@@ -1,0 +1,341 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,1,2,160,160,60,1
+Style: Day,DejaVu Sans,64,&H0000E0FF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,1,7,50,0,40,1
+Style: Hud,DejaVu Sans,40,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,1,7,52,0,120,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.00,0:00:06.00,Day,,0,0,0,,DÍA 1/30
+Dialogue: 1,0:00:00.00,0:00:06.00,Hud,,0,0,0,,18 °C    Comida 100 %
+Dialogue: 2,0:00:00.60,0:00:05.91,Sub,,0,0,0,,Me llamo Mateo y trabajo de guardia de seguridad nocturno en un centro comercial.
+Dialogue: 1,0:00:06.00,0:00:10.90,Day,,0,0,0,,DÍA 1/30
+Dialogue: 1,0:00:06.00,0:00:10.90,Hud,,0,0,0,,18 °C    Comida 100 %
+Dialogue: 2,0:00:06.11,0:00:10.84,Sub,,0,0,0,,Esa noche cayó la mayor tormenta de nieve de los últimos cuarenta años.
+Dialogue: 1,0:00:10.90,0:00:16.03,Day,,0,0,0,,DÍA 1/30
+Dialogue: 1,0:00:10.90,0:00:16.03,Hud,,0,0,0,,18 °C    Comida 100 %
+Dialogue: 2,0:00:11.04,0:00:15.96,Sub,,0,0,0,,A las diez cerré las puertas, como siempre. A las diez y cuarto se fue la luz.
+Dialogue: 1,0:00:16.03,0:00:21.47,Day,,0,0,0,,DÍA 1/30
+Dialogue: 1,0:00:16.03,0:00:21.47,Hud,,0,0,0,,17 °C    Comida 100 %
+Dialogue: 2,0:00:16.16,0:00:21.40,Sub,,0,0,0,,Me quedé solo en la oscuridad, con una linterna y un maniquí que me miraba fijamente.
+Dialogue: 1,0:00:21.47,0:00:26.03,Day,,0,0,0,,DÍA 1/30
+Dialogue: 1,0:00:21.47,0:00:26.03,Hud,,0,0,0,,16 °C    Comida 100 %
+Dialogue: 2,0:00:21.60,0:00:25.95,Sub,,0,0,0,,Por la mañana, la nieve tapaba las puertas de cristal hasta el techo.
+Dialogue: 1,0:00:26.03,0:00:30.97,Day,,0,0,0,,DÍA 1/30
+Dialogue: 1,0:00:26.03,0:00:30.97,Hud,,0,0,0,,16 °C    Comida 100 %
+Dialogue: 2,0:00:26.15,0:00:30.90,Sub,,0,0,0,,No había cobertura, no había radio, y nadie sabía que seguíamos dentro.
+Dialogue: 1,0:00:30.97,0:00:37.90,Day,,0,0,0,,DÍA 1/30
+Dialogue: 1,0:00:30.97,0:00:37.90,Hud,,0,0,0,,15 °C    Comida 100 %
+Dialogue: 2,0:00:31.10,0:00:37.81,Sub,,0,0,0,,Éramos cuatro: yo, Lía la reponedora, Doña Rosa, que se había dormido en un sillón, y Beto, un repartidor.
+Dialogue: 1,0:00:37.90,0:00:43.70,Day,,0,0,0,,DÍA 1/30
+Dialogue: 1,0:00:37.90,0:00:43.70,Hud,,0,0,0,,15 °C    Comida 100 %
+Dialogue: 2,0:00:38.01,0:00:43.62,Sub,,0,0,0,,Más el maniquí, al que le puse mi chaleco amarillo y llamé Paco. Tiene mejor cara que yo.
+Dialogue: 1,0:00:43.70,0:00:47.90,Day,,0,0,0,,DÍA 2/30
+Dialogue: 1,0:00:43.70,0:00:47.90,Hud,,0,0,0,,11 °C    Comida 100 %
+Dialogue: 2,0:00:43.82,0:00:47.82,Sub,,0,0,0,,La primera norma de la supervivencia es saber con qué cuentas.
+Dialogue: 1,0:00:47.90,0:00:53.63,Day,,0,0,0,,DÍA 2/30
+Dialogue: 1,0:00:47.90,0:00:53.63,Hud,,0,0,0,,11 °C    Comida 100 %
+Dialogue: 2,0:00:48.02,0:00:53.54,Sub,,0,0,0,,Teníamos un supermercado pequeño, tres máquinas de refrescos y una tienda de golosinas.
+Dialogue: 1,0:00:53.63,0:01:00.30,Day,,0,0,0,,DÍA 2/30
+Dialogue: 1,0:00:53.63,0:01:00.30,Hud,,0,0,0,,11 °C    Comida 100 %
+Dialogue: 2,0:00:53.74,0:01:00.22,Sub,,0,0,0,,Lía lo apuntó todo en una libreta y calculó treinta días de comida para cuatro, con raciones justas.
+Dialogue: 1,0:01:00.30,0:01:03.90,Day,,0,0,0,,DÍA 2/30
+Dialogue: 1,0:01:00.30,0:01:03.90,Hud,,0,0,0,,10 °C    Comida 100 %
+Dialogue: 2,0:01:00.42,0:01:03.81,Sub,,0,0,0,,Treinta días parecía mucho. Spoiler: no lo era.
+Dialogue: 1,0:01:03.90,0:01:08.07,Day,,0,0,0,,DÍA 3/30
+Dialogue: 1,0:01:03.90,0:01:08.07,Hud,,0,0,0,,4 °C    Comida 95 %
+Dialogue: 2,0:01:04.01,0:01:07.99,Sub,,0,0,0,,Sin calefacción, el edificio se enfriaba una hora tras otra.
+Dialogue: 1,0:01:08.07,0:01:13.33,Day,,0,0,0,,DÍA 3/30
+Dialogue: 1,0:01:08.07,0:01:13.33,Hud,,0,0,0,,4 °C    Comida 95 %
+Dialogue: 2,0:01:08.19,0:01:13.26,Sub,,0,0,0,,A las tres de la tarde, el atrio estaba a cuatro grados y mi nariz ya no era mía.
+Dialogue: 1,0:01:13.33,0:01:18.40,Day,,0,0,0,,DÍA 3/30
+Dialogue: 1,0:01:13.33,0:01:18.40,Hud,,0,0,0,,9 °C    Comida 95 %
+Dialogue: 2,0:01:13.46,0:01:18.32,Sub,,0,0,0,,Doña Rosa dijo lo más sensato del mes: nos vamos a la tienda de deportes.
+Dialogue: 1,0:01:18.40,0:01:24.13,Day,,0,0,0,,DÍA 3/30
+Dialogue: 1,0:01:18.40,0:01:24.13,Hud,,0,0,0,,9 °C    Comida 95 %
+Dialogue: 2,0:01:18.52,0:01:24.06,Sub,,0,0,0,,Tiendas de campaña dentro de la tienda, sacos de dormir, calcetines térmicos para todos.
+Dialogue: 1,0:01:24.13,0:01:29.80,Day,,0,0,0,,DÍA 3/30
+Dialogue: 1,0:01:24.13,0:01:29.80,Hud,,0,0,0,,10 °C    Comida 94 %
+Dialogue: 2,0:01:24.26,0:01:29.71,Sub,,0,0,0,,Dormimos sin tiritar por primera vez. Paco también tuvo saco, y no dio las gracias.
+Dialogue: 1,0:01:29.80,0:01:34.37,Day,,0,0,0,,DÍA 4/30
+Dialogue: 1,0:01:29.80,0:01:34.37,Hud,,0,0,0,,8 °C    Comida 92 %
+Dialogue: 2,0:01:29.91,0:01:34.28,Sub,,0,0,0,,Beto quiso hacer una hoguera con los muebles de la tienda de decoración.
+Dialogue: 1,0:01:34.37,0:01:40.30,Day,,0,0,0,,DÍA 4/30
+Dialogue: 1,0:01:34.37,0:01:40.30,Hud,,0,0,0,,8 °C    Comida 92 %
+Dialogue: 2,0:01:34.48,0:01:40.21,Sub,,0,0,0,,Le explicamos lo del humo en un edificio cerrado. Lo entendió bastante rápido, tosiendo.
+Dialogue: 1,0:01:40.30,0:01:45.53,Day,,0,0,0,,DÍA 5/30
+Dialogue: 1,0:01:40.30,0:01:45.53,Hud,,0,0,0,,8 °C    Comida 90 %
+Dialogue: 2,0:01:40.41,0:01:45.46,Sub,,0,0,0,,Para tener agua, rompimos el hielo de la fuente del atrio y lo fundimos con velas.
+Dialogue: 1,0:01:45.53,0:01:51.10,Day,,0,0,0,,DÍA 5/30
+Dialogue: 1,0:01:45.53,0:01:51.10,Hud,,0,0,0,,9 °C    Comida 88 %
+Dialogue: 2,0:01:45.66,0:01:51.03,Sub,,0,0,0,,Racionamos todo: el agua, la comida y, sobre todo, las pilas de la única linterna.
+Dialogue: 1,0:01:51.10,0:01:56.67,Day,,0,0,0,,DÍA 6/30
+Dialogue: 1,0:01:51.10,0:01:56.67,Hud,,0,0,0,,9 °C    Comida 86 %
+Dialogue: 2,0:01:51.23,0:01:56.58,Sub,,0,0,0,,Nos organizamos por turnos. Yo hacía la ronda nocturna, porque para eso me pagaban.
+Dialogue: 1,0:01:56.67,0:02:01.60,Day,,0,0,0,,DÍA 6/30
+Dialogue: 1,0:01:56.67,0:02:01.60,Hud,,0,0,0,,7 °C    Comida 85 %
+Dialogue: 2,0:01:56.78,0:02:01.51,Sub,,0,0,0,,De noche, el centro comercial hacía ruidos que de día jamás había oído.
+Dialogue: 1,0:02:01.60,0:02:06.23,Day,,0,0,0,,DÍA 6/30
+Dialogue: 1,0:02:01.60,0:02:06.23,Hud,,0,0,0,,7 °C    Comida 85 %
+Dialogue: 2,0:02:01.71,0:02:06.16,Sub,,0,0,0,,Eran solo las vigas enfriándose. Pero Paco se quedó muy callado.
+Dialogue: 1,0:02:06.23,0:02:12.87,Day,,0,0,0,,DÍA 6/30
+Dialogue: 1,0:02:06.23,0:02:12.87,Hud,,0,0,0,,8 °C    Comida 84 %
+Dialogue: 2,0:02:06.36,0:02:12.78,Sub,,0,0,0,,Para no volvernos locos, Lía inventó el gimnasio del centro comercial: carreras de carros de la compra.
+Dialogue: 1,0:02:12.87,0:02:18.80,Day,,0,0,0,,DÍA 6/30
+Dialogue: 1,0:02:12.87,0:02:18.80,Hud,,0,0,0,,8 °C    Comida 84 %
+Dialogue: 2,0:02:12.98,0:02:18.71,Sub,,0,0,0,,Beto ganó las diez primeras. En la undécima chocó con Paco, y Paco ganó por no moverse.
+Dialogue: 1,0:02:18.80,0:02:25.80,Day,,0,0,0,,DÍA 7/30
+Dialogue: 1,0:02:18.80,0:02:25.80,Hud,,0,0,0,,9 °C    Comida 82 %
+Dialogue: 2,0:02:18.91,0:02:25.73,Sub,,0,0,0,,Al séptimo día inventamos las normas del centro: no gritar, no mentir, y repartir todo a partes iguales.
+Dialogue: 1,0:02:25.80,0:02:31.07,Day,,0,0,0,,DÍA 7/30
+Dialogue: 1,0:02:25.80,0:02:31.07,Hud,,0,0,0,,9 °C    Comida 82 %
+Dialogue: 2,0:02:25.93,0:02:30.98,Sub,,0,0,0,,Doña Rosa añadió una cuarta: nadie toca las galletas de nata sin permiso.
+Dialogue: 1,0:02:31.07,0:02:36.23,Day,,0,0,0,,DÍA 9/30
+Dialogue: 1,0:02:31.07,0:02:36.23,Hud,,0,0,0,,9 °C    Comida 76 %
+Dialogue: 2,0:02:31.18,0:02:36.15,Sub,,0,0,0,,Al noveno día se acabó el café, y supimos lo que era una emergencia de verdad.
+Dialogue: 1,0:02:36.23,0:02:42.97,Day,,0,0,0,,DÍA 9/30
+Dialogue: 1,0:02:36.23,0:02:42.97,Hud,,0,0,0,,9 °C    Comida 76 %
+Dialogue: 2,0:02:36.35,0:02:42.89,Sub,,0,0,0,,Beto lloró. Lía se escondió detrás de una columna. Doña Rosa, que no bebe café, nos miró con lástima.
+Dialogue: 1,0:02:42.97,0:02:48.93,Day,,0,0,0,,DÍA 9/30
+Dialogue: 1,0:02:42.97,0:02:48.93,Hud,,0,0,0,,9 °C    Comida 76 %
+Dialogue: 2,0:02:43.09,0:02:48.85,Sub,,0,0,0,,Pasamos la mañana con dolor de cabeza, mirando fijamente a una cafetera sin corriente.
+Dialogue: 1,0:02:48.93,0:02:54.57,Day,,0,0,0,,DÍA 8/30
+Dialogue: 1,0:02:48.93,0:02:54.57,Hud,,0,0,0,,9 °C    Comida 78 %
+Dialogue: 2,0:02:49.05,0:02:54.48,Sub,,0,0,0,,Al octavo día, las cámaras de la zona de comida rápida empezaron a descongelarse.
+Dialogue: 1,0:02:54.57,0:03:00.27,Day,,0,0,0,,DÍA 8/30
+Dialogue: 1,0:02:54.57,0:03:00.27,Hud,,0,0,0,,9 °C    Comida 78 %
+Dialogue: 2,0:02:54.68,0:03:00.20,Sub,,0,0,0,,Ocho congeladores llenos de hamburguesas, helados y patatas, a punto de estropearse.
+Dialogue: 1,0:03:00.27,0:03:03.53,Day,,0,0,0,,DÍA 8/30
+Dialogue: 1,0:03:00.27,0:03:03.53,Hud,,0,0,0,,9 °C    Comida 78 %
+Dialogue: 2,0:03:00.40,0:03:03.44,Sub,,0,0,0,,Hicimos lo único razonable: un banquete.
+Dialogue: 1,0:03:03.53,0:03:08.80,Day,,0,0,0,,DÍA 8/30
+Dialogue: 1,0:03:03.53,0:03:08.80,Hud,,0,0,0,,9 °C    Comida 78 %
+Dialogue: 2,0:03:03.64,0:03:08.74,Sub,,0,0,0,,Cocinamos con una barbacoa de camping, con las puertas abiertas para la ventilación.
+Dialogue: 1,0:03:08.80,0:03:12.67,Day,,0,0,0,,DÍA 8/30
+Dialogue: 1,0:03:08.80,0:03:12.67,Hud,,0,0,0,,10 °C    Comida 78 %
+Dialogue: 2,0:03:08.94,0:03:12.60,Sub,,0,0,0,,Fue la mejor cena de mi vida. Y la peor para mi estómago.
+Dialogue: 1,0:03:12.67,0:03:17.70,Day,,0,0,0,,DÍA 9/30
+Dialogue: 1,0:03:12.67,0:03:17.70,Hud,,0,0,0,,9 °C    Comida 74 %
+Dialogue: 2,0:03:12.80,0:03:17.61,Sub,,0,0,0,,Al día siguiente, la comida de verdad volvió a contar y el festín se acabó.
+Dialogue: 1,0:03:17.70,0:03:23.07,Day,,0,0,0,,DÍA 10/30
+Dialogue: 1,0:03:17.70,0:03:23.07,Hud,,0,0,0,,8 °C    Comida 61 %
+Dialogue: 2,0:03:17.81,0:03:22.97,Sub,,0,0,0,,Llegamos al día diez y el marcador de comida marcaba sesenta y uno por ciento.
+Dialogue: 1,0:03:23.07,0:03:28.93,Day,,0,0,0,,DÍA 10/30
+Dialogue: 1,0:03:23.07,0:03:28.93,Hud,,0,0,0,,8 °C    Comida 61 %
+Dialogue: 2,0:03:23.17,0:03:28.86,Sub,,0,0,0,,Y quedaban todavía veinte días. Las matemáticas no mentían, pero tampoco ayudaban.
+Dialogue: 1,0:03:28.93,0:03:34.23,Day,,0,0,0,,DÍA 11/30
+Dialogue: 1,0:03:28.93,0:03:34.23,Hud,,0,0,0,,8 °C    Comida 58 %
+Dialogue: 2,0:03:29.06,0:03:34.15,Sub,,0,0,0,,Beto descubrió que la tienda de mascotas vendía pienso, y se ofreció a probarlo.
+Dialogue: 1,0:03:34.23,0:03:38.37,Day,,0,0,0,,DÍA 11/30
+Dialogue: 1,0:03:34.23,0:03:38.37,Hud,,0,0,0,,8 °C    Comida 58 %
+Dialogue: 2,0:03:34.35,0:03:38.27,Sub,,0,0,0,,Votamos que no. Beto votó que sí, pero perdió cuatro a uno.
+Dialogue: 1,0:03:38.37,0:03:44.10,Day,,0,0,0,,DÍA 11/30
+Dialogue: 1,0:03:38.37,0:03:44.10,Hud,,0,0,0,,8 °C    Comida 57 %
+Dialogue: 2,0:03:38.47,0:03:44.04,Sub,,0,0,0,,Esa misma noche desaparecieron las galletas de nata. Las de la norma número cuatro.
+Dialogue: 1,0:03:44.10,0:03:49.77,Day,,0,0,0,,DÍA 11/30
+Dialogue: 1,0:03:44.10,0:03:49.77,Hud,,0,0,0,,8 °C    Comida 57 %
+Dialogue: 2,0:03:44.24,0:03:49.69,Sub,,0,0,0,,Abrimos una investigación seria. Paco hizo de juez, aunque no dijo ni una palabra.
+Dialogue: 1,0:03:49.77,0:03:56.03,Day,,0,0,0,,DÍA 11/30
+Dialogue: 1,0:03:49.77,0:03:56.03,Hud,,0,0,0,,8 °C    Comida 57 %
+Dialogue: 2,0:03:49.89,0:03:55.96,Sub,,0,0,0,,Beto tenía migas en la barba. Lía tenía migas en la manga. Yo tenía migas en el bolsillo.
+Dialogue: 1,0:03:56.03,0:04:01.97,Day,,0,0,0,,DÍA 11/30
+Dialogue: 1,0:03:56.03,0:04:01.97,Hud,,0,0,0,,8 °C    Comida 57 %
+Dialogue: 2,0:03:56.16,0:04:01.90,Sub,,0,0,0,,Y Doña Rosa, con la caja vacía en el bolso, dijo muy digna: yo solo pasaba por aquí.
+Dialogue: 1,0:04:01.97,0:04:07.93,Day,,0,0,0,,DÍA 11/30
+Dialogue: 1,0:04:01.97,0:04:07.93,Hud,,0,0,0,,8 °C    Comida 57 %
+Dialogue: 2,0:04:02.10,0:04:07.85,Sub,,0,0,0,,Nos comimos todos las galletas, en silencio. Y el juicio se archivó por falta de pruebas.
+Dialogue: 1,0:04:07.93,0:04:13.87,Day,,0,0,0,,DÍA 12/30
+Dialogue: 1,0:04:07.93,0:04:13.87,Hud,,0,0,0,,8 °C    Comida 55 %
+Dialogue: 2,0:04:08.05,0:04:13.78,Sub,,0,0,0,,Lía encontró en la juguetería algo que no debía existir: un tren eléctrico con baterías.
+Dialogue: 1,0:04:13.87,0:04:18.10,Day,,0,0,0,,DÍA 12/30
+Dialogue: 1,0:04:13.87,0:04:18.10,Hud,,0,0,0,,8 °C    Comida 55 %
+Dialogue: 2,0:04:13.98,0:04:18.01,Sub,,0,0,0,,Lo conectó, y durante diez minutos fuimos niños otra vez.
+Dialogue: 1,0:04:18.10,0:04:22.67,Day,,0,0,0,,DÍA 13/30
+Dialogue: 1,0:04:18.10,0:04:22.67,Hud,,0,0,0,,8 °C    Comida 52 %
+Dialogue: 2,0:04:18.21,0:04:22.60,Sub,,0,0,0,,Hicimos un torneo de pelotas con un casco de bombero como portería.
+Dialogue: 1,0:04:22.67,0:04:28.77,Day,,0,0,0,,DÍA 13/30
+Dialogue: 1,0:04:22.67,0:04:28.77,Hud,,0,0,0,,8 °C    Comida 52 %
+Dialogue: 2,0:04:22.80,0:04:28.68,Sub,,0,0,0,,Por la tarde, Lía tocó una guitarra de la tienda de música, sin amplificador, pero con toda el alma.
+Dialogue: 1,0:04:28.77,0:04:34.10,Day,,0,0,0,,DÍA 13/30
+Dialogue: 1,0:04:28.77,0:04:34.10,Hud,,0,0,0,,8 °C    Comida 52 %
+Dialogue: 2,0:04:28.88,0:04:34.02,Sub,,0,0,0,,Beto cantó. Doña Rosa bailó. Yo hice de público, que es lo que mejor se me da.
+Dialogue: 1,0:04:34.10,0:04:40.47,Day,,0,0,0,,DÍA 13/30
+Dialogue: 1,0:04:34.10,0:04:40.47,Hud,,0,0,0,,8 °C    Comida 52 %
+Dialogue: 2,0:04:34.22,0:04:40.40,Sub,,0,0,0,,Paco, con una chaqueta de lentejuelas, hizo de estrella invitada. Fue el que más aplausos recibió.
+Dialogue: 1,0:04:40.47,0:04:44.13,Day,,0,0,0,,DÍA 14/30
+Dialogue: 1,0:04:40.47,0:04:44.13,Hud,,0,0,0,,7 °C    Comida 50 %
+Dialogue: 2,0:04:40.60,0:04:44.05,Sub,,0,0,0,,El día catorce, una vela se cayó entre los peluches.
+Dialogue: 1,0:04:44.13,0:04:48.20,Day,,0,0,0,,DÍA 14/30
+Dialogue: 1,0:04:44.13,0:04:48.20,Hud,,0,0,0,,7 °C    Comida 50 %
+Dialogue: 2,0:04:44.25,0:04:48.12,Sub,,0,0,0,,Saltó la alarma de incendios. Y con ella, los aspersores.
+Dialogue: 1,0:04:48.20,0:04:52.93,Day,,0,0,0,,DÍA 14/30
+Dialogue: 1,0:04:48.20,0:04:52.93,Hud,,0,0,0,,3 °C    Comida 50 %
+Dialogue: 2,0:04:48.32,0:04:52.86,Sub,,0,0,0,,Llovió dentro del centro comercial. Y el agua se heló sobre el suelo.
+Dialogue: 1,0:04:52.93,0:04:57.30,Day,,0,0,0,,DÍA 14/30
+Dialogue: 1,0:04:52.93,0:04:57.30,Hud,,0,0,0,,3 °C    Comida 50 %
+Dialogue: 2,0:04:53.06,0:04:57.24,Sub,,0,0,0,,Pasamos dos días yendo a por la cena con patines de plástico.
+Dialogue: 1,0:04:57.30,0:05:02.50,Day,,0,0,0,,DÍA 15/30
+Dialogue: 1,0:04:57.30,0:05:02.50,Hud,,0,0,0,,4 °C    Comida 48 %
+Dialogue: 2,0:04:57.44,0:05:02.42,Sub,,0,0,0,,A mitad del mes, hicimos balance. Quedaba la mitad de todo. Menos la paciencia.
+Dialogue: 1,0:05:02.50,0:05:07.70,Day,,0,0,0,,DÍA 16/30
+Dialogue: 1,0:05:02.50,0:05:07.70,Hud,,0,0,0,,4 °C    Comida 45 %
+Dialogue: 2,0:05:02.62,0:05:07.61,Sub,,0,0,0,,Beto empezó a hablar con una máquina de refrescos. Yo ya hablaba con un maniquí.
+Dialogue: 1,0:05:07.70,0:05:11.30,Day,,0,0,0,,DÍA 16/30
+Dialogue: 1,0:05:07.70,0:05:11.30,Hud,,0,0,0,,4 °C    Comida 45 %
+Dialogue: 2,0:05:07.81,0:05:11.22,Sub,,0,0,0,,Nadie dijo nada. Estábamos todos igual de mal.
+Dialogue: 1,0:05:11.30,0:05:17.00,Day,,0,0,0,,DÍA 17/30
+Dialogue: 1,0:05:11.30,0:05:17.00,Hud,,0,0,0,,5 °C    Comida 42 %
+Dialogue: 2,0:05:11.42,0:05:16.93,Sub,,0,0,0,,Se rompió la última pila de la linterna. Desde entonces, la luz era la de los móviles.
+Dialogue: 1,0:05:17.00,0:05:21.67,Day,,0,0,0,,DÍA 17/30
+Dialogue: 1,0:05:17.00,0:05:21.67,Hud,,0,0,0,,5 °C    Comida 42 %
+Dialogue: 2,0:05:17.13,0:05:21.59,Sub,,0,0,0,,Y los móviles también se quedaban sin batería, uno a uno, como velas.
+Dialogue: 1,0:05:21.67,0:05:26.27,Day,,0,0,0,,DÍA 17/30
+Dialogue: 1,0:05:21.67,0:05:26.27,Hud,,0,0,0,,5 °C    Comida 42 %
+Dialogue: 2,0:05:21.79,0:05:26.18,Sub,,0,0,0,,Ese mismo día era el cumpleaños de Lía, y nadie lo había olvidado.
+Dialogue: 1,0:05:26.27,0:05:32.30,Day,,0,0,0,,DÍA 17/30
+Dialogue: 1,0:05:26.27,0:05:32.30,Hud,,0,0,0,,5 °C    Comida 42 %
+Dialogue: 2,0:05:26.38,0:05:32.22,Sub,,0,0,0,,Beto encontró una tarta congelada en la pastelería, perfectamente conservada por el frío.
+Dialogue: 1,0:05:32.30,0:05:37.90,Day,,0,0,0,,DÍA 17/30
+Dialogue: 1,0:05:32.30,0:05:37.90,Hud,,0,0,0,,5 °C    Comida 42 %
+Dialogue: 2,0:05:32.42,0:05:37.81,Sub,,0,0,0,,Le pusimos tres velas, porque no quedaban más. Lía dijo que con eso le bastaba.
+Dialogue: 1,0:05:37.90,0:05:44.37,Day,,0,0,0,,DÍA 17/30
+Dialogue: 1,0:05:37.90,0:05:44.37,Hud,,0,0,0,,5 °C    Comida 42 %
+Dialogue: 2,0:05:38.01,0:05:44.27,Sub,,0,0,0,,Cantamos el cumpleaños feliz tan bajito que parecía una oración. Fue el mejor día del encierro.
+Dialogue: 1,0:05:44.37,0:05:48.50,Day,,0,0,0,,DÍA 18/30
+Dialogue: 1,0:05:44.37,0:05:48.50,Hud,,0,0,0,,6 °C    Comida 40 %
+Dialogue: 2,0:05:44.47,0:05:48.43,Sub,,0,0,0,,En la tienda de música, Lía encontró una radio de manivela.
+Dialogue: 1,0:05:48.50,0:05:52.67,Day,,0,0,0,,DÍA 18/30
+Dialogue: 1,0:05:48.50,0:05:52.67,Hud,,0,0,0,,6 °C    Comida 40 %
+Dialogue: 2,0:05:48.63,0:05:52.58,Sub,,0,0,0,,Tres horas girando, y por fin, una voz entre la estática.
+Dialogue: 1,0:05:52.67,0:05:56.83,Day,,0,0,0,,DÍA 18/30
+Dialogue: 1,0:05:52.67,0:05:56.83,Hud,,0,0,0,,6 °C    Comida 40 %
+Dialogue: 2,0:05:52.78,0:05:56.76,Sub,,0,0,0,,Decía que las quitanieves trabajaban por orden de prioridad.
+Dialogue: 1,0:05:56.83,0:06:02.63,Day,,0,0,0,,DÍA 18/30
+Dialogue: 1,0:05:56.83,0:06:02.63,Hud,,0,0,0,,6 °C    Comida 40 %
+Dialogue: 2,0:05:56.96,0:06:02.56,Sub,,0,0,0,,Primero hospitales, después carreteras. Los centros comerciales, los últimos de la lista.
+Dialogue: 1,0:06:02.63,0:06:08.30,Day,,0,0,0,,DÍA 19/30
+Dialogue: 1,0:06:02.63,0:06:08.30,Hud,,0,0,0,,6 °C    Comida 38 %
+Dialogue: 2,0:06:02.76,0:06:08.22,Sub,,0,0,0,,No éramos una prioridad. Éramos un aparcamiento enterrado bajo tres metros de nieve.
+Dialogue: 1,0:06:08.30,0:06:11.83,Day,,0,0,0,,DÍA 19/30
+Dialogue: 1,0:06:08.30,0:06:11.83,Hud,,0,0,0,,6 °C    Comida 38 %
+Dialogue: 2,0:06:08.42,0:06:11.74,Sub,,0,0,0,,Esa noche nadie habló en la cena, ni siquiera Paco.
+Dialogue: 1,0:06:11.83,0:06:17.23,Day,,0,0,0,,DÍA 20/30
+Dialogue: 1,0:06:11.83,0:06:17.23,Hud,,0,0,0,,6 °C    Comida 35 %
+Dialogue: 2,0:06:11.94,0:06:17.16,Sub,,0,0,0,,Doña Rosa lo resumió muy bien: si nadie viene a por nosotros, salimos nosotros.
+Dialogue: 1,0:06:17.23,0:06:21.17,Day,,0,0,0,,DÍA 20/30
+Dialogue: 1,0:06:17.23,0:06:21.17,Hud,,0,0,0,,6 °C    Comida 35 %
+Dialogue: 2,0:06:17.36,0:06:21.09,Sub,,0,0,0,,Y así empezó el plan más ridículo de nuestras vidas.
+Dialogue: 1,0:06:21.17,0:06:26.93,Day,,0,0,0,,DÍA 20/30
+Dialogue: 1,0:06:21.17,0:06:26.93,Hud,,0,0,0,,6 °C    Comida 35 %
+Dialogue: 2,0:06:21.29,0:06:26.85,Sub,,0,0,0,,Antes del plan, probamos con otro: pintar un enorme S O S en el cristal de la entrada.
+Dialogue: 1,0:06:26.93,0:06:32.20,Day,,0,0,0,,DÍA 20/30
+Dialogue: 1,0:06:26.93,0:06:32.20,Hud,,0,0,0,,6 °C    Comida 35 %
+Dialogue: 2,0:06:27.05,0:06:32.12,Sub,,0,0,0,,Lo escribimos con pintura de una tienda de manualidades, muy grande y muy bonito.
+Dialogue: 1,0:06:32.20,0:06:37.80,Day,,0,0,0,,DÍA 21/30
+Dialogue: 1,0:06:32.20,0:06:37.80,Hud,,0,0,0,,6 °C    Comida 33 %
+Dialogue: 2,0:06:32.32,0:06:37.71,Sub,,0,0,0,,Al día siguiente pasó un helicóptero. Lo vimos, lo saludamos, saltamos como locos.
+Dialogue: 1,0:06:37.80,0:06:44.40,Day,,0,0,0,,DÍA 21/30
+Dialogue: 1,0:06:37.80,0:06:44.40,Hud,,0,0,0,,6 °C    Comida 33 %
+Dialogue: 2,0:06:37.91,0:06:44.31,Sub,,0,0,0,,Pero lo habíamos escrito desde dentro. Desde fuera, el mensaje decía exactamente lo contrario.
+Dialogue: 1,0:06:44.40,0:06:49.57,Day,,0,0,0,,DÍA 21/30
+Dialogue: 1,0:06:44.40,0:06:49.57,Hud,,0,0,0,,6 °C    Comida 33 %
+Dialogue: 2,0:06:44.51,0:06:49.47,Sub,,0,0,0,,El piloto vio un cartel al revés, pensó que era publicidad, y siguió su camino.
+Dialogue: 1,0:06:49.57,0:06:53.60,Day,,0,0,0,,DÍA 21/30
+Dialogue: 1,0:06:49.57,0:06:53.60,Hud,,0,0,0,,7 °C    Comida 32 %
+Dialogue: 2,0:06:49.67,0:06:53.53,Sub,,0,0,0,,En la tienda de jardinería había palas, picos y carretillas.
+Dialogue: 1,0:06:53.60,0:06:57.73,Day,,0,0,0,,DÍA 21/30
+Dialogue: 1,0:06:53.60,0:06:57.73,Hud,,0,0,0,,7 °C    Comida 32 %
+Dialogue: 2,0:06:53.73,0:06:57.65,Sub,,0,0,0,,Empezamos a cavar desde la puerta principal, hacia arriba.
+Dialogue: 1,0:06:57.73,0:07:02.17,Day,,0,0,0,,DÍA 22/30
+Dialogue: 1,0:06:57.73,0:07:02.17,Hud,,0,0,0,,7 °C    Comida 30 %
+Dialogue: 2,0:06:57.85,0:07:02.09,Sub,,0,0,0,,El túnel avanzaba medio metro al día. Y a veces, retrocedía.
+Dialogue: 1,0:07:02.17,0:07:07.53,Day,,0,0,0,,DÍA 22/30
+Dialogue: 1,0:07:02.17,0:07:07.53,Hud,,0,0,0,,7 °C    Comida 30 %
+Dialogue: 2,0:07:02.29,0:07:07.44,Sub,,0,0,0,,Para mantener la moral, cada día vestíamos a Paco con algo distinto de las tiendas.
+Dialogue: 1,0:07:07.53,0:07:13.40,Day,,0,0,0,,DÍA 22/30
+Dialogue: 1,0:07:07.53,0:07:13.40,Hud,,0,0,0,,7 °C    Comida 30 %
+Dialogue: 2,0:07:07.64,0:07:13.33,Sub,,0,0,0,,Un día de torero, otro de astronauta, y otro de payaso. El de payaso era mi favorito.
+Dialogue: 1,0:07:13.40,0:07:19.17,Day,,0,0,0,,DÍA 23/30
+Dialogue: 1,0:07:13.40,0:07:19.17,Hud,,0,0,0,,7 °C    Comida 28 %
+Dialogue: 2,0:07:13.53,0:07:19.07,Sub,,0,0,0,,Un derrumbe tapó a Beto hasta la cintura. Salió riéndose, y eso nos asustó más.
+Dialogue: 1,0:07:19.17,0:07:24.40,Day,,0,0,0,,DÍA 23/30
+Dialogue: 1,0:07:19.17,0:07:24.40,Hud,,0,0,0,,7 °C    Comida 28 %
+Dialogue: 2,0:07:19.27,0:07:24.32,Sub,,0,0,0,,Esa tarde volvió a nevar, y una nueva tormenta cubrió el trabajo de tres días.
+Dialogue: 1,0:07:24.40,0:07:30.50,Day,,0,0,0,,DÍA 23/30
+Dialogue: 1,0:07:24.40,0:07:30.50,Hud,,0,0,0,,7 °C    Comida 28 %
+Dialogue: 2,0:07:24.52,0:07:30.43,Sub,,0,0,0,,Beto se sentó en la nieve y dijo que se rendía. Doña Rosa le dio una pala y una galleta.
+Dialogue: 1,0:07:30.50,0:07:35.87,Day,,0,0,0,,DÍA 23/30
+Dialogue: 1,0:07:30.50,0:07:35.87,Hud,,0,0,0,,7 °C    Comida 28 %
+Dialogue: 2,0:07:30.63,0:07:35.78,Sub,,0,0,0,,Y le dijo: aquí no se rinde nadie mientras queden galletas. Quedaban dos paquetes.
+Dialogue: 1,0:07:35.87,0:07:40.60,Day,,0,0,0,,DÍA 24/30
+Dialogue: 1,0:07:35.87,0:07:40.60,Hud,,0,0,0,,7 °C    Comida 25 %
+Dialogue: 2,0:07:35.98,0:07:40.52,Sub,,0,0,0,,Usamos carros de la compra como trineos para sacar la nieve del túnel.
+Dialogue: 1,0:07:40.60,0:07:44.53,Day,,0,0,0,,DÍA 25/30
+Dialogue: 1,0:07:40.60,0:07:44.53,Hud,,0,0,0,,7 °C    Comida 22 %
+Dialogue: 2,0:07:40.72,0:07:44.47,Sub,,0,0,0,,Quedaban cinco días de comida y cuatro metros de túnel.
+Dialogue: 1,0:07:44.53,0:07:50.70,Day,,0,0,0,,DÍA 25/30
+Dialogue: 1,0:07:44.53,0:07:50.70,Hud,,0,0,0,,7 °C    Comida 22 %
+Dialogue: 2,0:07:44.67,0:07:50.62,Sub,,0,0,0,,Hicimos el último inventario: doce latas, un paquete de pasta y tres tabletas de chocolate.
+Dialogue: 1,0:07:50.70,0:07:57.47,Day,,0,0,0,,DÍA 25/30
+Dialogue: 1,0:07:50.70,0:07:57.47,Hud,,0,0,0,,7 °C    Comida 22 %
+Dialogue: 2,0:07:50.82,0:07:57.40,Sub,,0,0,0,,Lía propuso guardar el chocolate para el día de la salida. Nadie lo discutió, y nadie dejó de mirarlo.
+Dialogue: 1,0:07:57.47,0:08:02.93,Day,,0,0,0,,DÍA 26/30
+Dialogue: 1,0:07:57.47,0:08:02.93,Hud,,0,0,0,,7 °C    Comida 20 %
+Dialogue: 2,0:07:57.60,0:08:02.86,Sub,,0,0,0,,Entonces nos dimos cuenta de que habíamos cavado en círculo. Y volvimos a empezar.
+Dialogue: 1,0:08:02.93,0:08:08.23,Day,,0,0,0,,DÍA 27/30
+Dialogue: 1,0:08:02.93,0:08:08.23,Hud,,0,0,0,,7 °C    Comida 16 %
+Dialogue: 2,0:08:03.06,0:08:08.16,Sub,,0,0,0,,Pero ya no cavábamos solo por salir. Cavábamos juntos, y eso era distinto.
+Dialogue: 1,0:08:08.23,0:08:13.83,Day,,0,0,0,,DÍA 27/30
+Dialogue: 1,0:08:08.23,0:08:13.83,Hud,,0,0,0,,7 °C    Comida 16 %
+Dialogue: 2,0:08:08.36,0:08:13.75,Sub,,0,0,0,,Esa noche, a la luz de una vela, cada uno confesó una cosa que nunca había contado.
+Dialogue: 1,0:08:13.83,0:08:22.73,Day,,0,0,0,,DÍA 27/30
+Dialogue: 1,0:08:13.83,0:08:22.73,Hud,,0,0,0,,7 °C    Comida 16 %
+Dialogue: 2,0:08:13.95,0:08:22.65,Sub,,0,0,0,,Lía había dejado la universidad. Beto escribía poemas. Doña Rosa había ganado un concurso de baile en 1974.
+Dialogue: 1,0:08:22.73,0:08:28.93,Day,,0,0,0,,DÍA 27/30
+Dialogue: 1,0:08:22.73,0:08:28.93,Hud,,0,0,0,,7 °C    Comida 16 %
+Dialogue: 2,0:08:22.85,0:08:28.86,Sub,,0,0,0,,Yo confesé que siempre había querido ser payaso, pero que mi madre decía que era poco serio.
+Dialogue: 1,0:08:28.93,0:08:33.93,Day,,0,0,0,,DÍA 27/30
+Dialogue: 1,0:08:28.93,0:08:33.93,Hud,,0,0,0,,7 °C    Comida 16 %
+Dialogue: 2,0:08:29.06,0:08:33.85,Sub,,0,0,0,,Paco no confesó nada. Pero su sonrisa, por una vez, parecía de verdad.
+Dialogue: 1,0:08:33.93,0:08:38.23,Day,,0,0,0,,DÍA 28/30
+Dialogue: 1,0:08:33.93,0:08:38.23,Hud,,0,0,0,,7 °C    Comida 12 %
+Dialogue: 2,0:08:34.05,0:08:38.16,Sub,,0,0,0,,Al amanecer del día veintiocho, sentimos aire frío en la cara.
+Dialogue: 1,0:08:38.23,0:08:43.13,Day,,0,0,0,,DÍA 28/30
+Dialogue: 1,0:08:38.23,0:08:43.13,Hud,,0,0,0,,7 °C    Comida 12 %
+Dialogue: 2,0:08:38.36,0:08:43.05,Sub,,0,0,0,,Nos abrazamos los cuatro. Beto lloró otra vez, pero esta vez de alegría.
+Dialogue: 1,0:08:43.13,0:08:49.20,Day,,0,0,0,,DÍA 28/30
+Dialogue: 1,0:08:43.13,0:08:49.20,Hud,,0,0,0,,7 °C    Comida 12 %
+Dialogue: 2,0:08:43.25,0:08:49.13,Sub,,0,0,0,,Doña Rosa sacó del bolso las últimas galletas de nata y las repartió. Sabían a victoria.
+Dialogue: 1,0:08:49.20,0:08:53.67,Day,,0,0,0,,DÍA 29/30
+Dialogue: 1,0:08:49.20,0:08:53.67,Hud,,0,0,0,,7 °C    Comida 8 %
+Dialogue: 2,0:08:49.33,0:08:53.57,Sub,,0,0,0,,Una luz blanca se colaba por un agujero del tamaño de una moneda.
+Dialogue: 1,0:08:53.67,0:08:57.87,Day,,0,0,0,,DÍA 29/30
+Dialogue: 1,0:08:53.67,0:08:57.87,Hud,,0,0,0,,7 °C    Comida 6 %
+Dialogue: 2,0:08:53.77,0:08:57.80,Sub,,0,0,0,,Esa noche no dormí. Paco tampoco, pero él nunca duerme.
+Dialogue: 1,0:08:57.87,0:09:01.67,Day,,0,0,0,,DÍA 30/30
+Dialogue: 1,0:08:57.87,0:09:01.67,Hud,,0,0,0,,7 °C    Comida 5 %
+Dialogue: 2,0:08:58.00,0:09:01.60,Sub,,0,0,0,,El día treinta rompimos la última capa de nieve.
+Dialogue: 1,0:09:01.67,0:09:05.67,Day,,0,0,0,,DÍA 30/30
+Dialogue: 1,0:09:01.67,0:09:05.67,Hud,,0,0,0,,-3 °C    Comida 5 %
+Dialogue: 2,0:09:01.80,0:09:05.59,Sub,,0,0,0,,El sol nos cegó. Hacía semanas que no veíamos el cielo.
+Dialogue: 1,0:09:05.67,0:09:09.97,Day,,0,0,0,,DÍA 30/30
+Dialogue: 1,0:09:05.67,0:09:09.97,Hud,,0,0,0,,-3 °C    Comida 5 %
+Dialogue: 2,0:09:05.79,0:09:09.90,Sub,,0,0,0,,Y al otro lado del aparcamiento vimos algo que no esperábamos.
+Dialogue: 1,0:09:09.97,0:09:13.73,Day,,0,0,0,,DÍA 30/30
+Dialogue: 1,0:09:09.97,0:09:13.73,Hud,,0,0,0,,-3 °C    Comida 5 %
+Dialogue: 2,0:09:10.10,0:09:13.66,Sub,,0,0,0,,Una cola de cien personas, esperando a que abriéramos.
+Dialogue: 1,0:09:13.73,0:09:19.17,Day,,0,0,0,,DÍA 30/30
+Dialogue: 1,0:09:13.73,0:09:19.17,Hud,,0,0,0,,-3 °C    Comida 5 %
+Dialogue: 2,0:09:13.86,0:09:19.08,Sub,,0,0,0,,Era el primer día de rebajas, y nadie en la ciudad había oído hablar de nosotros.
+Dialogue: 1,0:09:19.17,0:09:24.27,Day,,0,0,0,,DÍA 30/30
+Dialogue: 1,0:09:19.17,0:09:24.27,Hud,,0,0,0,,-3 °C    Comida 5 %
+Dialogue: 2,0:09:19.28,0:09:24.18,Sub,,0,0,0,,Me quité el chaleco amarillo, se lo dejé a Paco en la puerta, y me fui a casa.
+Dialogue: 1,0:09:24.27,0:09:30.80,Day,,0,0,0,,DÍA 30/30
+Dialogue: 1,0:09:24.27,0:09:30.80,Hud,,0,0,0,,-3 °C    Comida 5 %
+Dialogue: 2,0:09:24.38,0:09:29.11,Sub,,0,0,0,,Treinta días sobreviviendo. Y a las nueve de la mañana, ya había clientes.

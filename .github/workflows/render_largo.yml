@@ -1,0 +1,79 @@
+name: render-largo
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: "Trabajos en paralelo"
+        default: "40"
+      limit:
+        description: "Solo los primeros N fotogramas (prueba). 0 = todos"
+        default: "0"
+defaults:
+  run:
+    working-directory: largo
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      total: ${{ steps.m.outputs.total }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          node -e '
+          const j=JSON.parse(require("fs").readFileSync("web/chapter.json"));
+          const lim=+"${{ inputs.limit }}", total=lim>0?Math.min(lim,j.total):j.total, n=Math.min(+"${{ inputs.shards }}",total);
+          require("fs").appendFileSync(process.env.GITHUB_OUTPUT,"total="+total+"\nmatrix="+JSON.stringify({shard:[...Array(n).keys()]})+"\n");
+          '
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Render shard
+        run: |
+          TOTAL=${{ needs.plan.outputs.total }}
+          SH=${{ matrix.shard }}
+          PER=$(( (TOTAL + ${{ inputs.shards }} - 1) / ${{ inputs.shards }} ))
+          A=$(( SH * PER )); B=$(( A + PER - 1 )); [ $B -ge $TOTAL ] && B=$(( TOTAL - 1 ))
+          echo "frames $A-$B"
+          xvfb-run -a node render_cpu.mjs frames "$A-$B"
+          mkdir -p seg
+          ffmpeg -v error -y -framerate 30 -start_number $A -i frames/f%04d.jpg -c:v libx264 -preset veryfast -crf 14 -pix_fmt yuv420p -g 30 seg/seg$(printf %03d $SH).mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.shard }}
+          path: largo/seg/
+          retention-days: 2
+  assemble:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: seg-*
+          merge-multiple: true
+          path: largo/seg
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Encode
+        run: |
+          ls seg | sort | sed "s/^/file 'seg\//; s/$/'/" > list.txt
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy raw.mp4
+          ffmpeg -v error -y -i mix_raw.flac -af "loudnorm=I=-14:TP=-1.5:LRA=7" -ar 48000 -ac 2 mix.wav
+          ffmpeg -v error -y -i raw.mp4 -i mix.wav -map 0:v:0 -map 1:a:0 -vf "ass=largo.ass" -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart largo.mp4
+          ffprobe -v error -show_entries format=duration -of compact largo.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-largo
+          path: largo/largo.mp4
+          retention-days: 7

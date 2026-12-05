@@ -1,0 +1,1423 @@
+{
+ "title": "30 días encerrado en un centro comercial durante una tormenta de nieve",
+ "total": 17124,
+ "beats": [
+  {
+   "day": 1,
+   "place": "atrio",
+   "hud": {
+    "T": 18,
+    "C": 100
+   },
+   "text": "Me llamo Mateo y trabajo de guardia de seguridad nocturno en un centro comercial.",
+   "t0": 0.6,
+   "t1": 5.655963718820861,
+   "a": 0,
+   "b": 179
+  },
+  {
+   "day": 1,
+   "place": "exterior",
+   "hud": {
+    "T": 18,
+    "C": 100
+   },
+   "text": "Esa noche cayó la mayor tormenta de nieve de los últimos cuarenta años.",
+   "t0": 6.1059637188208615,
+   "t1": 10.585963718820862,
+   "a": 180,
+   "b": 326
+  },
+  {
+   "day": 1,
+   "place": "atrio",
+   "hud": {
+    "T": 18,
+    "C": 100
+   },
+   "text": "A las diez cerré las puertas, como siempre. A las diez y cuarto se fue la luz.",
+   "t0": 11.035963718820861,
+   "t1": 15.707936507936507,
+   "a": 327,
+   "b": 480
+  },
+  {
+   "day": 1,
+   "place": "atrio",
+   "hud": {
+    "T": 17,
+    "C": 100
+   },
+   "text": "Me quedé solo en la oscuridad, con una linterna y un maniquí que me miraba fijamente.",
+   "t0": 16.15793650793651,
+   "t1": 21.149909297052154,
+   "a": 481,
+   "b": 643
+  },
+  {
+   "day": 1,
+   "place": "entrada",
+   "hud": {
+    "T": 16,
+    "C": 100
+   },
+   "text": "Por la mañana, la nieve tapaba las puertas de cristal hasta el techo.",
+   "t0": 21.599909297052154,
+   "t1": 25.695873015873016,
+   "a": 644,
+   "b": 780
+  },
+  {
+   "day": 1,
+   "place": "entrada",
+   "hud": {
+    "T": 16,
+    "C": 100
+   },
+   "text": "No había cobertura, no había radio, y nadie sabía que seguíamos dentro.",
+   "t0": 26.145873015873015,
+   "t1": 30.64718820861678,
+   "a": 781,
+   "b": 928
+  },
+  {
+   "day": 1,
+   "place": "atrio",
+   "hud": {
+    "T": 15,
+    "C": 100
+   },
+   "text": "Éramos cuatro: yo, Lía la reponedora, Doña Rosa, que se había dormido en un sillón, y Beto, un repartidor.",
+   "t0": 31.097188208616778,
+   "t1": 37.561179138322,
+   "a": 929,
+   "b": 1136
+  },
+  {
+   "day": 1,
+   "place": "atrio",
+   "hud": {
+    "T": 15,
+    "C": 100
+   },
+   "text": "Más el maniquí, al que le puse mi chaleco amarillo y llamé Paco. Tiene mejor cara que yo.",
+   "t0": 38.011179138322,
+   "t1": 43.3658276643991,
+   "a": 1137,
+   "b": 1310
+  },
+  {
+   "day": 2,
+   "place": "atrio",
+   "hud": {
+    "T": 11,
+    "C": 100
+   },
+   "text": "La primera norma de la supervivencia es saber con qué cuentas.",
+   "t0": 43.8158276643991,
+   "t1": 47.5704761904762,
+   "a": 1311,
+   "b": 1436
+  },
+  {
+   "day": 2,
+   "place": "supermercado",
+   "hud": {
+    "T": 11,
+    "C": 100
+   },
+   "text": "Teníamos un supermercado pequeño, tres máquinas de refrescos y una tienda de golosinas.",
+   "t0": 48.0204761904762,
+   "t1": 53.289773242630396,
+   "a": 1437,
+   "b": 1608
+  },
+  {
+   "day": 2,
+   "place": "supermercado",
+   "hud": {
+    "T": 11,
+    "C": 100
+   },
+   "text": "Lía lo apuntó todo en una libreta y calculó treinta días de comida para cuatro, con raciones justas.",
+   "t0": 53.7397732426304,
+   "t1": 59.96907029478459,
+   "a": 1609,
+   "b": 1808
+  },
+  {
+   "day": 2,
+   "place": "atrio",
+   "hud": {
+    "T": 10,
+    "C": 100
+   },
+   "text": "Treinta días parecía mucho. Spoiler: no lo era.",
+   "t0": 60.419070294784596,
+   "t1": 63.55503401360546,
+   "a": 1809,
+   "b": 1916
+  },
+  {
+   "day": 3,
+   "place": "atrio",
+   "hud": {
+    "T": 4,
+    "C": 95
+   },
+   "text": "Sin calefacción, el edificio se enfriaba una hora tras otra.",
+   "t0": 64.00503401360545,
+   "t1": 67.73836734693879,
+   "a": 1917,
+   "b": 2041
+  },
+  {
+   "day": 3,
+   "place": "atrio",
+   "hud": {
+    "T": 4,
+    "C": 95
+   },
+   "text": "A las tres de la tarde, el atrio estaba a cuatro grados y mi nariz ya no era mía.",
+   "t0": 68.18836734693879,
+   "t1": 73.00968253968256,
+   "a": 2042,
+   "b": 2199
+  },
+  {
+   "day": 3,
+   "place": "deportes",
+   "hud": {
+    "T": 9,
+    "C": 95
+   },
+   "text": "Doña Rosa dijo lo más sensato del mes: nos vamos a la tienda de deportes.",
+   "t0": 73.45968253968256,
+   "t1": 78.06766439909299,
+   "a": 2200,
+   "b": 2351
+  },
+  {
+   "day": 3,
+   "place": "deportes",
+   "hud": {
+    "T": 9,
+    "C": 95
+   },
+   "text": "Tiendas de campaña dentro de la tienda, sacos de dormir, calcetines térmicos para todos.",
+   "t0": 78.517664399093,
+   "t1": 83.80832199546488,
+   "a": 2352,
+   "b": 2523
+  },
+  {
+   "day": 3,
+   "place": "deportes",
+   "hud": {
+    "T": 10,
+    "C": 94
+   },
+   "text": "Dormimos sin tiritar por primera vez. Paco también tuvo saco, y no dio las gracias.",
+   "t0": 84.25832199546488,
+   "t1": 89.46362811791386,
+   "a": 2524,
+   "b": 2693
+  },
+  {
+   "day": 4,
+   "place": "atrio",
+   "hud": {
+    "T": 8,
+    "C": 92
+   },
+   "text": "Beto quiso hacer una hoguera con los muebles de la tienda de decoración.",
+   "t0": 89.91362811791386,
+   "t1": 94.03095238095241,
+   "a": 2694,
+   "b": 2830
+  },
+  {
+   "day": 4,
+   "place": "atrio",
+   "hud": {
+    "T": 8,
+    "C": 92
+   },
+   "text": "Le explicamos lo del humo en un edificio cerrado. Lo entendió bastante rápido, tosiendo.",
+   "t0": 94.48095238095242,
+   "t1": 99.96358276643994,
+   "a": 2831,
+   "b": 3008
+  },
+  {
+   "day": 5,
+   "place": "atrio",
+   "hud": {
+    "T": 8,
+    "C": 90
+   },
+   "text": "Para tener agua, rompimos el hielo de la fuente del atrio y lo fundimos con velas.",
+   "t0": 100.41358276643994,
+   "t1": 105.21358276643994,
+   "a": 3009,
+   "b": 3165
+  },
+  {
+   "day": 5,
+   "place": "deportes",
+   "hud": {
+    "T": 9,
+    "C": 88
+   },
+   "text": "Racionamos todo: el agua, la comida y, sobre todo, las pilas de la única linterna.",
+   "t0": 105.66358276643994,
+   "t1": 110.78358276643995,
+   "a": 3166,
+   "b": 3332
+  },
+  {
+   "day": 6,
+   "place": "deportes",
+   "hud": {
+    "T": 9,
+    "C": 86
+   },
+   "text": "Nos organizamos por turnos. Yo hacía la ronda nocturna, porque para eso me pagaban.",
+   "t0": 111.23358276643995,
+   "t1": 116.33222222222227,
+   "a": 3333,
+   "b": 3499
+  },
+  {
+   "day": 6,
+   "place": "atrio",
+   "hud": {
+    "T": 7,
+    "C": 85
+   },
+   "text": "De noche, el centro comercial hacía ruidos que de día jamás había oído.",
+   "t0": 116.78222222222227,
+   "t1": 121.26222222222228,
+   "a": 3500,
+   "b": 3647
+  },
+  {
+   "day": 6,
+   "place": "atrio",
+   "hud": {
+    "T": 7,
+    "C": 85
+   },
+   "text": "Eran solo las vigas enfriándose. Pero Paco se quedó muy callado.",
+   "t0": 121.71222222222228,
+   "t1": 125.9148526077098,
+   "a": 3648,
+   "b": 3786
+  },
+  {
+   "day": 6,
+   "place": "atrio",
+   "hud": {
+    "T": 8,
+    "C": 84
+   },
+   "text": "Para no volvernos locos, Lía inventó el gimnasio del centro comercial: carreras de carros de la compra.",
+   "t0": 126.3648526077098,
+   "t1": 132.53015873015877,
+   "a": 3787,
+   "b": 3985
+  },
+  {
+   "day": 6,
+   "place": "atrio",
+   "hud": {
+    "T": 8,
+    "C": 84
+   },
+   "text": "Beto ganó las diez primeras. En la undécima chocó con Paco, y Paco ganó por no moverse.",
+   "t0": 132.98015873015876,
+   "t1": 138.4627891156463,
+   "a": 3986,
+   "b": 4163
+  },
+  {
+   "day": 7,
+   "place": "deportes",
+   "hud": {
+    "T": 9,
+    "C": 82
+   },
+   "text": "Al séptimo día inventamos las normas del centro: no gritar, no mentir, y repartir todo a partes iguales.",
+   "t0": 138.9127891156463,
+   "t1": 145.48344671201818,
+   "a": 4164,
+   "b": 4373
+  },
+  {
+   "day": 7,
+   "place": "deportes",
+   "hud": {
+    "T": 9,
+    "C": 82
+   },
+   "text": "Doña Rosa añadió una cuarta: nadie toca las galletas de nata sin permiso.",
+   "t0": 145.93344671201817,
+   "t1": 150.73344671201818,
+   "a": 4374,
+   "b": 4531
+  },
+  {
+   "day": 9,
+   "place": "supermercado",
+   "hud": {
+    "T": 9,
+    "C": 76
+   },
+   "text": "Al noveno día se acabó el café, y supimos lo que era una emergencia de verdad.",
+   "t0": 151.18344671201817,
+   "t1": 155.89809523809527,
+   "a": 4532,
+   "b": 4686
+  },
+  {
+   "day": 9,
+   "place": "supermercado",
+   "hud": {
+    "T": 9,
+    "C": 76
+   },
+   "text": "Beto lloró. Lía se escondió detrás de una columna. Doña Rosa, que no bebe café, nos miró con lástima.",
+   "t0": 156.34809523809525,
+   "t1": 162.64142857142858,
+   "a": 4687,
+   "b": 4888
+  },
+  {
+   "day": 9,
+   "place": "deportes",
+   "hud": {
+    "T": 9,
+    "C": 76
+   },
+   "text": "Pasamos la mañana con dolor de cabeza, mirando fijamente a una cafetera sin corriente.",
+   "t0": 163.09142857142857,
+   "t1": 168.5954195011338,
+   "a": 4889,
+   "b": 5067
+  },
+  {
+   "day": 8,
+   "place": "comida",
+   "hud": {
+    "T": 9,
+    "C": 78
+   },
+   "text": "Al octavo día, las cámaras de la zona de comida rápida empezaron a descongelarse.",
+   "t0": 169.04541950113378,
+   "t1": 174.22941043083898,
+   "a": 5068,
+   "b": 5236
+  },
+  {
+   "day": 8,
+   "place": "comida",
+   "hud": {
+    "T": 9,
+    "C": 78
+   },
+   "text": "Ocho congeladores llenos de hamburguesas, helados y patatas, a punto de estropearse.",
+   "t0": 174.67941043083897,
+   "t1": 179.94870748299317,
+   "a": 5237,
+   "b": 5407
+  },
+  {
+   "day": 8,
+   "place": "comida",
+   "hud": {
+    "T": 9,
+    "C": 78
+   },
+   "text": "Hicimos lo único razonable: un banquete.",
+   "t0": 180.39870748299316,
+   "t1": 183.19335600907027,
+   "a": 5408,
+   "b": 5505
+  },
+  {
+   "day": 8,
+   "place": "comida",
+   "hud": {
+    "T": 9,
+    "C": 78
+   },
+   "text": "Cocinamos con una barbacoa de camping, con las puertas abiertas para la ventilación.",
+   "t0": 183.64335600907026,
+   "t1": 188.48598639455778,
+   "a": 5506,
+   "b": 5663
+  },
+  {
+   "day": 8,
+   "place": "comida",
+   "hud": {
+    "T": 10,
+    "C": 78
+   },
+   "text": "Fue la mejor cena de mi vida. Y la peor para mi estómago.",
+   "t0": 188.93598639455777,
+   "t1": 192.3493197278911,
+   "a": 5664,
+   "b": 5779
+  },
+  {
+   "day": 9,
+   "place": "comida",
+   "hud": {
+    "T": 9,
+    "C": 74
+   },
+   "text": "Al día siguiente, la comida de verdad volvió a contar y el festín se acabó.",
+   "t0": 192.7993197278911,
+   "t1": 197.36462585034008,
+   "a": 5780,
+   "b": 5930
+  },
+  {
+   "day": 10,
+   "place": "atrio",
+   "hud": {
+    "T": 8,
+    "C": 61
+   },
+   "text": "Llegamos al día diez y el marcador de comida marcaba sesenta y uno por ciento.",
+   "t0": 197.81462585034006,
+   "t1": 202.72129251700673,
+   "a": 5931,
+   "b": 6091
+  },
+  {
+   "day": 10,
+   "place": "atrio",
+   "hud": {
+    "T": 8,
+    "C": 61
+   },
+   "text": "Y quedaban todavía veinte días. Las matemáticas no mentían, pero tampoco ayudaban.",
+   "t0": 203.17129251700672,
+   "t1": 208.61129251700672,
+   "a": 6092,
+   "b": 6267
+  },
+  {
+   "day": 11,
+   "place": "supermercado",
+   "hud": {
+    "T": 8,
+    "C": 58
+   },
+   "text": "Beto descubrió que la tienda de mascotas vendía pienso, y se ofreció a probarlo.",
+   "t0": 209.0612925170067,
+   "t1": 213.90392290249423,
+   "a": 6268,
+   "b": 6426
+  },
+  {
+   "day": 11,
+   "place": "supermercado",
+   "hud": {
+    "T": 8,
+    "C": 58
+   },
+   "text": "Votamos que no. Beto votó que sí, pero perdió cuatro a uno.",
+   "t0": 214.35392290249422,
+   "t1": 218.02321995464843,
+   "a": 6427,
+   "b": 6550
+  },
+  {
+   "day": 11,
+   "place": "deportes",
+   "hud": {
+    "T": 8,
+    "C": 57
+   },
+   "text": "Esa misma noche desaparecieron las galletas de nata. Las de la norma número cuatro.",
+   "t0": 218.4732199546484,
+   "t1": 223.78519274376407,
+   "a": 6551,
+   "b": 6722
+  },
+  {
+   "day": 11,
+   "place": "deportes",
+   "hud": {
+    "T": 8,
+    "C": 57
+   },
+   "text": "Abrimos una investigación seria. Paco hizo de juez, aunque no dijo ni una palabra.",
+   "t0": 224.23519274376406,
+   "t1": 229.44049886621303,
+   "a": 6723,
+   "b": 6892
+  },
+  {
+   "day": 11,
+   "place": "deportes",
+   "hud": {
+    "T": 8,
+    "C": 57
+   },
+   "text": "Beto tenía migas en la barba. Lía tenía migas en la manga. Yo tenía migas en el bolsillo.",
+   "t0": 229.89049886621302,
+   "t1": 235.71448979591824,
+   "a": 6893,
+   "b": 7080
+  },
+  {
+   "day": 11,
+   "place": "deportes",
+   "hud": {
+    "T": 8,
+    "C": 57
+   },
+   "text": "Y Doña Rosa, con la caja vacía en el bolso, dijo muy digna: yo solo pasaba por aquí.",
+   "t0": 236.16448979591823,
+   "t1": 241.64712018140577,
+   "a": 7081,
+   "b": 7258
+  },
+  {
+   "day": 11,
+   "place": "deportes",
+   "hud": {
+    "T": 8,
+    "C": 57
+   },
+   "text": "Nos comimos todos las galletas, en silencio. Y el juicio se archivó por falta de pruebas.",
+   "t0": 242.09712018140576,
+   "t1": 247.60111111111098,
+   "a": 7259,
+   "b": 7437
+  },
+  {
+   "day": 12,
+   "place": "jugueteria",
+   "hud": {
+    "T": 8,
+    "C": 55
+   },
+   "text": "Lía encontró en la juguetería algo que no debía existir: un tren eléctrico con baterías.",
+   "t0": 248.05111111111097,
+   "t1": 253.5337414965985,
+   "a": 7438,
+   "b": 7615
+  },
+  {
+   "day": 12,
+   "place": "jugueteria",
+   "hud": {
+    "T": 8,
+    "C": 55
+   },
+   "text": "Lo conectó, y durante diez minutos fuimos niños otra vez.",
+   "t0": 253.9837414965985,
+   "t1": 257.75970521541933,
+   "a": 7616,
+   "b": 7742
+  },
+  {
+   "day": 13,
+   "place": "jugueteria",
+   "hud": {
+    "T": 8,
+    "C": 52
+   },
+   "text": "Hicimos un torneo de pelotas con un casco de bombero como portería.",
+   "t0": 258.2097052154193,
+   "t1": 262.34834467120163,
+   "a": 7743,
+   "b": 7879
+  },
+  {
+   "day": 13,
+   "place": "musica",
+   "hud": {
+    "T": 8,
+    "C": 52
+   },
+   "text": "Por la tarde, Lía tocó una guitarra de la tienda de música, sin amplificador, pero con toda el alma.",
+   "t0": 262.7983446712016,
+   "t1": 268.43031746031727,
+   "a": 7880,
+   "b": 8062
+  },
+  {
+   "day": 13,
+   "place": "musica",
+   "hud": {
+    "T": 8,
+    "C": 52
+   },
+   "text": "Beto cantó. Doña Rosa bailó. Yo hice de público, que es lo que mejor se me da.",
+   "t0": 268.88031746031726,
+   "t1": 273.76562358276624,
+   "a": 8063,
+   "b": 8222
+  },
+  {
+   "day": 13,
+   "place": "musica",
+   "hud": {
+    "T": 8,
+    "C": 52
+   },
+   "text": "Paco, con una chaqueta de lentejuelas, hizo de estrella invitada. Fue el que más aplausos recibió.",
+   "t0": 274.2156235827662,
+   "t1": 280.1462811791381,
+   "a": 8223,
+   "b": 8413
+  },
+  {
+   "day": 14,
+   "place": "jugueteria",
+   "hud": {
+    "T": 7,
+    "C": 50
+   },
+   "text": "El día catorce, una vela se cayó entre los peluches.",
+   "t0": 280.5962811791381,
+   "t1": 283.7962811791381,
+   "a": 8414,
+   "b": 8523
+  },
+  {
+   "day": 14,
+   "place": "jugueteria",
+   "hud": {
+    "T": 7,
+    "C": 50
+   },
+   "text": "Saltó la alarma de incendios. Y con ella, los aspersores.",
+   "t0": 284.24628117913807,
+   "t1": 287.87294784580473,
+   "a": 8524,
+   "b": 8645
+  },
+  {
+   "day": 14,
+   "place": "atrio",
+   "hud": {
+    "T": 3,
+    "C": 50
+   },
+   "text": "Llovió dentro del centro comercial. Y el agua se heló sobre el suelo.",
+   "t0": 288.3229478458047,
+   "t1": 292.61092970521514,
+   "a": 8646,
+   "b": 8787
+  },
+  {
+   "day": 14,
+   "place": "atrio",
+   "hud": {
+    "T": 3,
+    "C": 50
+   },
+   "text": "Pasamos dos días yendo a por la cena con patines de plástico.",
+   "t0": 293.06092970521513,
+   "t1": 296.98623582766413,
+   "a": 8788,
+   "b": 8918
+  },
+  {
+   "day": 15,
+   "place": "atrio",
+   "hud": {
+    "T": 4,
+    "C": 48
+   },
+   "text": "A mitad del mes, hicimos balance. Quedaba la mitad de todo. Menos la paciencia.",
+   "t0": 297.4362358276641,
+   "t1": 302.172199546485,
+   "a": 8919,
+   "b": 9074
+  },
+  {
+   "day": 16,
+   "place": "atrio",
+   "hud": {
+    "T": 4,
+    "C": 45
+   },
+   "text": "Beto empezó a hablar con una máquina de refrescos. Yo ya hablaba con un maniquí.",
+   "t0": 302.622199546485,
+   "t1": 307.35816326530585,
+   "a": 9075,
+   "b": 9230
+  },
+  {
+   "day": 16,
+   "place": "atrio",
+   "hud": {
+    "T": 4,
+    "C": 45
+   },
+   "text": "Nadie dijo nada. Estábamos todos igual de mal.",
+   "t0": 307.80816326530584,
+   "t1": 310.9654875283444,
+   "a": 9231,
+   "b": 9338
+  },
+  {
+   "day": 17,
+   "place": "atrio",
+   "hud": {
+    "T": 5,
+    "C": 42
+   },
+   "text": "Se rompió la última pila de la linterna. Desde entonces, la luz era la de los móviles.",
+   "t0": 311.4154875283444,
+   "t1": 316.68478458049856,
+   "a": 9339,
+   "b": 9509
+  },
+  {
+   "day": 17,
+   "place": "atrio",
+   "hud": {
+    "T": 5,
+    "C": 42
+   },
+   "text": "Y los móviles también se quedaban sin batería, uno a uno, como velas.",
+   "t0": 317.13478458049855,
+   "t1": 321.33741496598606,
+   "a": 9510,
+   "b": 9649
+  },
+  {
+   "day": 17,
+   "place": "comida",
+   "hud": {
+    "T": 5,
+    "C": 42
+   },
+   "text": "Ese mismo día era el cumpleaños de Lía, y nadie lo había olvidado.",
+   "t0": 321.78741496598604,
+   "t1": 325.92605442176836,
+   "a": 9650,
+   "b": 9787
+  },
+  {
+   "day": 17,
+   "place": "comida",
+   "hud": {
+    "T": 5,
+    "C": 42
+   },
+   "text": "Beto encontró una tarta congelada en la pastelería, perfectamente conservada por el frío.",
+   "t0": 326.37605442176834,
+   "t1": 331.96535147392257,
+   "a": 9788,
+   "b": 9968
+  },
+  {
+   "day": 17,
+   "place": "comida",
+   "hud": {
+    "T": 5,
+    "C": 42
+   },
+   "text": "Le pusimos tres velas, porque no quedaban más. Lía dijo que con eso le bastaba.",
+   "t0": 332.41535147392256,
+   "t1": 337.55666666666633,
+   "a": 9969,
+   "b": 10136
+  },
+  {
+   "day": 17,
+   "place": "comida",
+   "hud": {
+    "T": 5,
+    "C": 42
+   },
+   "text": "Cantamos el cumpleaños feliz tan bajito que parecía una oración. Fue el mejor día del encierro.",
+   "t0": 338.0066666666663,
+   "t1": 344.02263038548716,
+   "a": 10137,
+   "b": 10330
+  },
+  {
+   "day": 18,
+   "place": "musica",
+   "hud": {
+    "T": 6,
+    "C": 40
+   },
+   "text": "En la tienda de música, Lía encontró una radio de manivela.",
+   "t0": 344.47263038548715,
+   "t1": 348.1846031746028,
+   "a": 10331,
+   "b": 10454
+  },
+  {
+   "day": 18,
+   "place": "musica",
+   "hud": {
+    "T": 6,
+    "C": 40
+   },
+   "text": "Tres horas girando, y por fin, una voz entre la estática.",
+   "t0": 348.6346031746028,
+   "t1": 352.32526077097464,
+   "a": 10455,
+   "b": 10579
+  },
+  {
+   "day": 18,
+   "place": "musica",
+   "hud": {
+    "T": 6,
+    "C": 40
+   },
+   "text": "Decía que las quitanieves trabajaban por orden de prioridad.",
+   "t0": 352.7752607709746,
+   "t1": 356.508594104308,
+   "a": 10580,
+   "b": 10704
+  },
+  {
+   "day": 18,
+   "place": "musica",
+   "hud": {
+    "T": 6,
+    "C": 40
+   },
+   "text": "Primero hospitales, después carreteras. Los centros comerciales, los últimos de la lista.",
+   "t0": 356.95859410430796,
+   "t1": 362.31324263038505,
+   "a": 10705,
+   "b": 10878
+  },
+  {
+   "day": 19,
+   "place": "musica",
+   "hud": {
+    "T": 6,
+    "C": 38
+   },
+   "text": "No éramos una prioridad. Éramos un aparcamiento enterrado bajo tres metros de nieve.",
+   "t0": 362.76324263038504,
+   "t1": 367.968548752834,
+   "a": 10879,
+   "b": 11048
+  },
+  {
+   "day": 19,
+   "place": "atrio",
+   "hud": {
+    "T": 6,
+    "C": 38
+   },
+   "text": "Esa noche nadie habló en la cena, ni siquiera Paco.",
+   "t0": 368.418548752834,
+   "t1": 371.49052154194965,
+   "a": 11049,
+   "b": 11154
+  },
+  {
+   "day": 20,
+   "place": "atrio",
+   "hud": {
+    "T": 6,
+    "C": 35
+   },
+   "text": "Doña Rosa lo resumió muy bien: si nadie viene a por nosotros, salimos nosotros.",
+   "t0": 371.94052154194964,
+   "t1": 376.91117913832153,
+   "a": 11155,
+   "b": 11316
+  },
+  {
+   "day": 20,
+   "place": "atrio",
+   "hud": {
+    "T": 6,
+    "C": 35
+   },
+   "text": "Y así empezó el plan más ridículo de nuestras vidas.",
+   "t0": 377.3611791383215,
+   "t1": 380.8385034013601,
+   "a": 11317,
+   "b": 11434
+  },
+  {
+   "day": 20,
+   "place": "entrada",
+   "hud": {
+    "T": 6,
+    "C": 35
+   },
+   "text": "Antes del plan, probamos con otro: pintar un enorme S O S en el cristal de la entrada.",
+   "t0": 381.28850340136006,
+   "t1": 386.6004761904757,
+   "a": 11435,
+   "b": 11607
+  },
+  {
+   "day": 20,
+   "place": "entrada",
+   "hud": {
+    "T": 6,
+    "C": 35
+   },
+   "text": "Lo escribimos con pintura de una tienda de manualidades, muy grande y muy bonito.",
+   "t0": 387.0504761904757,
+   "t1": 391.8717913832195,
+   "a": 11608,
+   "b": 11765
+  },
+  {
+   "day": 21,
+   "place": "exterior",
+   "hud": {
+    "T": 6,
+    "C": 33
+   },
+   "text": "Al día siguiente pasó un helicóptero. Lo vimos, lo saludamos, saltamos como locos.",
+   "t0": 392.3217913832195,
+   "t1": 397.46310657596325,
+   "a": 11766,
+   "b": 11933
+  },
+  {
+   "day": 21,
+   "place": "exterior",
+   "hud": {
+    "T": 6,
+    "C": 33
+   },
+   "text": "Pero lo habíamos escrito desde dentro. Desde fuera, el mensaje decía exactamente lo contrario.",
+   "t0": 397.91310657596324,
+   "t1": 404.0570975056685,
+   "a": 11934,
+   "b": 12131
+  },
+  {
+   "day": 21,
+   "place": "exterior",
+   "hud": {
+    "T": 6,
+    "C": 33
+   },
+   "text": "El piloto vio un cartel al revés, pensó que era publicidad, y siguió su camino.",
+   "t0": 404.50709750566847,
+   "t1": 409.22174603174557,
+   "a": 12132,
+   "b": 12286
+  },
+  {
+   "day": 21,
+   "place": "jardineria",
+   "hud": {
+    "T": 7,
+    "C": 32
+   },
+   "text": "En la tienda de jardinería había palas, picos y carretillas.",
+   "t0": 409.67174603174556,
+   "t1": 413.2770521541945,
+   "a": 12287,
+   "b": 12407
+  },
+  {
+   "day": 21,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 32
+   },
+   "text": "Empezamos a cavar desde la puerta principal, hacia arriba.",
+   "t0": 413.7270521541945,
+   "t1": 417.3963492063487,
+   "a": 12408,
+   "b": 12531
+  },
+  {
+   "day": 22,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 30
+   },
+   "text": "El túnel avanzaba medio metro al día. Y a veces, retrocedía.",
+   "t0": 417.8463492063487,
+   "t1": 421.8356462585029,
+   "a": 12532,
+   "b": 12664
+  },
+  {
+   "day": 22,
+   "place": "atrio",
+   "hud": {
+    "T": 7,
+    "C": 30
+   },
+   "text": "Para mantener la moral, cada día vestíamos a Paco con algo distinto de las tiendas.",
+   "t0": 422.2856462585029,
+   "t1": 427.1923129251695,
+   "a": 12665,
+   "b": 12825
+  },
+  {
+   "day": 22,
+   "place": "atrio",
+   "hud": {
+    "T": 7,
+    "C": 30
+   },
+   "text": "Un día de torero, otro de astronauta, y otro de payaso. El de payaso era mi favorito.",
+   "t0": 427.6423129251695,
+   "t1": 433.0823129251695,
+   "a": 12826,
+   "b": 13001
+  },
+  {
+   "day": 23,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 28
+   },
+   "text": "Un derrumbe tapó a Beto hasta la cintura. Salió riéndose, y eso nos asustó más.",
+   "t0": 433.5323129251695,
+   "t1": 438.8229705215414,
+   "a": 13002,
+   "b": 13174
+  },
+  {
+   "day": 23,
+   "place": "exterior",
+   "hud": {
+    "T": 7,
+    "C": 28
+   },
+   "text": "Esa tarde volvió a nevar, y una nueva tormenta cubrió el trabajo de tres días.",
+   "t0": 439.27297052154137,
+   "t1": 444.0729705215414,
+   "a": 13175,
+   "b": 13331
+  },
+  {
+   "day": 23,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 28
+   },
+   "text": "Beto se sentó en la nieve y dijo que se rendía. Doña Rosa le dio una pala y una galleta.",
+   "t0": 444.52297052154137,
+   "t1": 450.1763038548747,
+   "a": 13332,
+   "b": 13514
+  },
+  {
+   "day": 23,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 28
+   },
+   "text": "Y le dijo: aquí no se rinde nadie mientras queden galletas. Quedaban dos paquetes.",
+   "t0": 450.62630385487466,
+   "t1": 455.5329705215413,
+   "a": 13515,
+   "b": 13675
+  },
+  {
+   "day": 24,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 25
+   },
+   "text": "Usamos carros de la compra como trineos para sacar la nieve del túnel.",
+   "t0": 455.9829705215413,
+   "t1": 460.2709523809517,
+   "a": 13676,
+   "b": 13817
+  },
+  {
+   "day": 25,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 22
+   },
+   "text": "Quedaban cinco días de comida y cuatro metros de túnel.",
+   "t0": 460.7209523809517,
+   "t1": 464.219591836734,
+   "a": 13818,
+   "b": 13935
+  },
+  {
+   "day": 25,
+   "place": "supermercado",
+   "hud": {
+    "T": 7,
+    "C": 22
+   },
+   "text": "Hicimos el último inventario: doce latas, un paquete de pasta y tres tabletas de chocolate.",
+   "t0": 464.669591836734,
+   "t1": 470.36555555555486,
+   "a": 13936,
+   "b": 14120
+  },
+  {
+   "day": 25,
+   "place": "supermercado",
+   "hud": {
+    "T": 7,
+    "C": 22
+   },
+   "text": "Lía propuso guardar el chocolate para el día de la salida. Nadie lo discutió, y nadie dejó de mirarlo.",
+   "t0": 470.81555555555485,
+   "t1": 477.1515192743757,
+   "a": 14121,
+   "b": 14323
+  },
+  {
+   "day": 26,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 20
+   },
+   "text": "Entonces nos dimos cuenta de que habíamos cavado en círculo. Y volvimos a empezar.",
+   "t0": 477.6015192743757,
+   "t1": 482.614852607709,
+   "a": 14324,
+   "b": 14487
+  },
+  {
+   "day": 27,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 16
+   },
+   "text": "Pero ya no cavábamos solo por salir. Cavábamos juntos, y eso era distinto.",
+   "t0": 483.064852607709,
+   "t1": 487.90748299319654,
+   "a": 14488,
+   "b": 14646
+  },
+  {
+   "day": 27,
+   "place": "deportes",
+   "hud": {
+    "T": 7,
+    "C": 16
+   },
+   "text": "Esa noche, a la luz de una vela, cada uno confesó una cosa que nunca había contado.",
+   "t0": 488.3574829931965,
+   "t1": 493.4987981859403,
+   "a": 14647,
+   "b": 14814
+  },
+  {
+   "day": 27,
+   "place": "deportes",
+   "hud": {
+    "T": 7,
+    "C": 16
+   },
+   "text": "Lía había dejado la universidad. Beto escribía poemas. Doña Rosa había ganado un concurso de baile en 1974.",
+   "t0": 493.9487981859403,
+   "t1": 502.39678004535074,
+   "a": 14815,
+   "b": 15081
+  },
+  {
+   "day": 27,
+   "place": "deportes",
+   "hud": {
+    "T": 7,
+    "C": 16
+   },
+   "text": "Yo confesé que siempre había querido ser payaso, pero que mi madre decía que era poco serio.",
+   "t0": 502.8467800453507,
+   "t1": 508.6067800453507,
+   "a": 15082,
+   "b": 15267
+  },
+  {
+   "day": 27,
+   "place": "deportes",
+   "hud": {
+    "T": 7,
+    "C": 16
+   },
+   "text": "Paco no confesó nada. Pero su sonrisa, por una vez, parecía de verdad.",
+   "t0": 509.0567800453507,
+   "t1": 513.6007709750559,
+   "a": 15268,
+   "b": 15417
+  },
+  {
+   "day": 28,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 12
+   },
+   "text": "Al amanecer del día veintiocho, sentimos aire frío en la cara.",
+   "t0": 514.0507709750559,
+   "t1": 517.9120861677997,
+   "a": 15418,
+   "b": 15546
+  },
+  {
+   "day": 28,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 12
+   },
+   "text": "Nos abrazamos los cuatro. Beto lloró otra vez, pero esta vez de alegría.",
+   "t0": 518.3620861677997,
+   "t1": 522.7994104308383,
+   "a": 15547,
+   "b": 15693
+  },
+  {
+   "day": 28,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 12
+   },
+   "text": "Doña Rosa sacó del bolso las últimas galletas de nata y las repartió. Sabían a victoria.",
+   "t0": 523.2494104308383,
+   "t1": 528.8813832199539,
+   "a": 15694,
+   "b": 15875
+  },
+  {
+   "day": 29,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 8
+   },
+   "text": "Una luz blanca se colaba por un agujero del tamaño de una moneda.",
+   "t0": 529.331383219954,
+   "t1": 533.3206802721081,
+   "a": 15876,
+   "b": 16009
+  },
+  {
+   "day": 29,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 6
+   },
+   "text": "Esa noche no dormí. Paco tampoco, pero él nunca duerme.",
+   "t0": 533.7706802721082,
+   "t1": 537.546643990929,
+   "a": 16010,
+   "b": 16135
+  },
+  {
+   "day": 30,
+   "place": "entrada",
+   "hud": {
+    "T": 7,
+    "C": 5
+   },
+   "text": "El día treinta rompimos la última capa de nieve.",
+   "t0": 537.9966439909291,
+   "t1": 541.3459410430833,
+   "a": 16136,
+   "b": 16249
+  },
+  {
+   "day": 30,
+   "place": "exterior",
+   "hud": {
+    "T": -3,
+    "C": 5
+   },
+   "text": "El sol nos cegó. Hacía semanas que no veíamos el cielo.",
+   "t0": 541.7959410430833,
+   "t1": 545.3372562358271,
+   "a": 16250,
+   "b": 16369
+  },
+  {
+   "day": 30,
+   "place": "exterior",
+   "hud": {
+    "T": -3,
+    "C": 5
+   },
+   "text": "Y al otro lado del aparcamiento vimos algo que no esperábamos.",
+   "t0": 545.7872562358272,
+   "t1": 549.6485714285709,
+   "a": 16370,
+   "b": 16498
+  },
+  {
+   "day": 30,
+   "place": "exterior",
+   "hud": {
+    "T": -3,
+    "C": 5
+   },
+   "text": "Una cola de cien personas, esperando a que abriéramos.",
+   "t0": 550.098571428571,
+   "t1": 553.4052380952376,
+   "a": 16499,
+   "b": 16611
+  },
+  {
+   "day": 30,
+   "place": "exterior",
+   "hud": {
+    "T": -3,
+    "C": 5
+   },
+   "text": "Era el primer día de rebajas, y nadie en la ciudad había oído hablar de nosotros.",
+   "t0": 553.8552380952376,
+   "t1": 558.8258956916095,
+   "a": 16612,
+   "b": 16774
+  },
+  {
+   "day": 30,
+   "place": "exterior",
+   "hud": {
+    "T": -3,
+    "C": 5
+   },
+   "text": "Me quité el chaleco amarillo, se lo dejé a Paco en la puerta, y me fui a casa.",
+   "t0": 559.2758956916095,
+   "t1": 563.9265532879814,
+   "a": 16775,
+   "b": 16927
+  },
+  {
+   "day": 30,
+   "place": "exterior",
+   "hud": {
+    "T": -3,
+    "C": 5
+   },
+   "text": "Treinta días sobreviviendo. Y a las nueve de la mañana, ya había clientes.",
+   "t0": 564.3765532879814,
+   "t1": 568.8565532879815,
+   "a": 16928,
+   "b": 17123
+  }
+ ]
+}
