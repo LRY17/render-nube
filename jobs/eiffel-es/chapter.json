@@ -1,0 +1,167 @@
+{
+ "title": "El hombre que vendi\u00f3 la Torre Eiffel",
+ "total": 1173,
+ "beats": [
+  {
+   "text": "En mil novecientos veinticinco, un estafador vendi\u00f3 la Torre Eiffel. O eso cuenta la historia.",
+   "set": "N",
+   "cam": "up",
+   "cast": [],
+   "a": 0,
+   "b": 221,
+   "ty": 13
+  },
+  {
+   "text": "Victor Lustig hab\u00eda le\u00eddo que mantener la torre le costaba a Par\u00eds una fortuna.",
+   "set": "L",
+   "cam": "close",
+   "cast": [
+    [
+     "lustig",
+     "smile",
+     "hip",
+     "point",
+     0,
+     -4.0,
+     {}
+    ]
+   ],
+   "a": 222,
+   "b": 376
+  },
+  {
+   "text": "As\u00ed que se hizo pasar por funcionario del gobierno, e invit\u00f3 a chatarreros a un hotel de lujo.",
+   "set": "L",
+   "cam": "wide",
+   "cast": [
+    [
+     "lustig",
+     "grin",
+     "hip",
+     "hip",
+     0,
+     -5.4,
+     {}
+    ],
+    [
+     "dealer",
+     "neutral",
+     "hang",
+     "hang",
+     -2.2,
+     -3.4,
+     {}
+    ],
+    [
+     "poisson",
+     "smile",
+     "hang",
+     "hang",
+     2.0,
+     -3.2,
+     {}
+    ],
+    [
+     "dealer",
+     "nervous",
+     "hang",
+     "hang",
+     0.2,
+     -2.4,
+     {}
+    ]
+   ],
+   "a": 377,
+   "b": 554,
+   "sfx": [
+    "ting"
+   ]
+  },
+  {
+   "text": "Les dijo que la torre se vender\u00eda como chatarra, y que el trato deb\u00eda ser secreto.",
+   "set": "L",
+   "cam": "two",
+   "cast": [
+    [
+     "lustig",
+     "stern",
+     "cross",
+     "point",
+     -0.8,
+     -4.0,
+     {}
+    ],
+    [
+     "poisson",
+     "shock",
+     "cheek",
+     "cheek",
+     0.9,
+     -3.8,
+     {}
+    ]
+   ],
+   "a": 555,
+   "b": 714,
+   "sfx": [
+    "thunk"
+   ]
+  },
+  {
+   "text": "Uno de ellos, Andr\u00e9 Poisson, le crey\u00f3, y pag\u00f3.",
+   "set": "L",
+   "cam": "close",
+   "cast": [
+    [
+     "poisson",
+     "grin",
+     "hip",
+     "lift",
+     0,
+     -3.8,
+     {}
+    ]
+   ],
+   "a": 715,
+   "b": 819,
+   "sfx": [
+    "coins"
+   ]
+  },
+  {
+   "text": "Lustig se llev\u00f3 el dinero y se fue a Viena antes de que nadie lo notara.",
+   "set": "N",
+   "cam": "two",
+   "cast": [
+    [
+     "lustig",
+     "grin",
+     "wave",
+     "hip",
+     0,
+     -3.4,
+     {
+      "wave": 1
+     }
+    ]
+   ],
+   "a": 820,
+   "b": 959,
+   "sfx": [
+    "ting"
+   ]
+  },
+  {
+   "text": "La leyenda dice que incluso lo intent\u00f3 una segunda vez. La torre sigue en pie.",
+   "set": "N",
+   "cam": "up",
+   "cast": [],
+   "a": 960,
+   "b": 1172,
+   "ty": 13,
+   "sfx": [
+    "bell"
+   ]
+  }
+ ]
+}

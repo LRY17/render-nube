@@ -1,0 +1,75 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Carpeta dentro de jobs/ (por ejemplo eiffel-en)"
+        required: true
+      shards:
+        description: "Trabajos en paralelo"
+        default: "20"
+      limit:
+        description: "Solo los primeros N fotogramas (prueba). 0 = todos"
+        default: "0"
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      total: ${{ steps.m.outputs.total }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          node -e '
+          const j=JSON.parse(require("fs").readFileSync("jobs/${{ inputs.job }}/chapter.json"));
+          const lim=+"${{ inputs.limit }}", total=lim>0?Math.min(lim,j.total):j.total, n=Math.min(+"${{ inputs.shards }}",total);
+          const o=require("fs").appendFileSync;
+          o(process.env.GITHUB_OUTPUT,"total="+total+"\nmatrix="+JSON.stringify({shard:[...Array(n).keys()]})+"\n");
+          '
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - name: Render shard
+        run: |
+          cp jobs/${{ inputs.job }}/chapter.json web/chapter.json
+          TOTAL=${{ needs.plan.outputs.total }}
+          SH=${{ matrix.shard }}
+          PER=$(( (TOTAL + ${{ inputs.shards }} - 1) / ${{ inputs.shards }} ))
+          A=$(( SH * PER )); B=$(( A + PER - 1 )); [ $B -ge $TOTAL ] && B=$(( TOTAL - 1 ))
+          echo "frames $A-$B"
+          xvfb-run -a node render_cpu.mjs frames "$A-$B"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.shard }}
+          path: frames/
+          retention-days: 2
+  assemble:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          merge-multiple: true
+          path: frames
+      - name: Encode
+        run: |
+          ffmpeg -v error -y -i jobs/${{ inputs.job }}/mix_raw.wav -af "loudnorm=I=-14:TP=-1.5:LRA=7" -ar 48000 -ac 2 mix.wav
+          ffmpeg -v error -y -framerate 30 -i frames/f%04d.jpg -i mix.wav -map 0:v:0 -map 1:a:0 -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart ${{ inputs.job }}.mp4
+          ffprobe -v error -show_entries format=duration -of compact ${{ inputs.job }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.job }}
+          path: ${{ inputs.job }}.mp4
+          retention-days: 7

@@ -1,0 +1,267 @@
+{
+ "title": "La guerra de los em\u00fas",
+ "total": 1119,
+ "beats": [
+  {
+   "text": "En mil novecientos treinta y dos, el ej\u00e9rcito australiano fue a la guerra contra unos p\u00e1jaros.",
+   "set": "O",
+   "cam": "two",
+   "cast": [
+    [
+     "major",
+     "stern",
+     "cross",
+     "cross",
+     -0.8,
+     -3.6,
+     {}
+    ],
+    [
+     "emu",
+     "smug",
+     "hang",
+     "hang",
+     0.9,
+     -3.6,
+     {}
+    ]
+   ],
+   "a": 0,
+   "b": 194
+  },
+  {
+   "text": "Miles de em\u00fas destrozaban los cultivos de trigo del oeste de Australia, y los granjeros pidieron ayuda.",
+   "set": "O",
+   "cam": "wide",
+   "cast": [
+    [
+     "farmer",
+     "pained",
+     "point",
+     "hang",
+     -2.3,
+     -3.0,
+     {}
+    ],
+    [
+     "emu",
+     "smug",
+     "hang",
+     "hang",
+     0.2,
+     -5.6,
+     {}
+    ],
+    [
+     "emu",
+     "neutral",
+     "hang",
+     "hang",
+     2.0,
+     -4.6,
+     {}
+    ],
+    [
+     "emu",
+     "smug",
+     "hang",
+     "hang",
+     -0.9,
+     -7.0,
+     {}
+    ],
+    [
+     "emu",
+     "neutral",
+     "hang",
+     "hang",
+     3.2,
+     -7.4,
+     {}
+    ]
+   ],
+   "a": 195,
+   "b": 399
+  },
+  {
+   "text": "Llegaron soldados con dos ametralladoras y diez mil balas.",
+   "set": "O",
+   "cam": "wide",
+   "cast": [
+    [
+     "major",
+     "stern",
+     "hip",
+     "point",
+     -1.4,
+     -4.0,
+     {}
+    ],
+    [
+     "soldier",
+     "neutral",
+     "cross",
+     "cross",
+     0.2,
+     -4.2,
+     {}
+    ],
+    [
+     "soldier",
+     "stern",
+     "hang",
+     "hip",
+     1.6,
+     -4.0,
+     {}
+    ]
+   ],
+   "a": 400,
+   "b": 534,
+   "sfx": [
+    "thunk"
+   ]
+  },
+  {
+   "text": "Pero los em\u00fas se divid\u00edan en grupos peque\u00f1os, y los soldados no pod\u00edan alcanzarlos.",
+   "set": "O",
+   "cam": "wide",
+   "cast": [
+    [
+     "soldier",
+     "shock",
+     "cheek",
+     "point",
+     -2.0,
+     -3.2,
+     {}
+    ],
+    [
+     "soldier",
+     "pained",
+     "cheek",
+     "cheek",
+     -0.6,
+     -3.6,
+     {}
+    ],
+    [
+     "emu",
+     "smug",
+     "hang",
+     "hang",
+     1.2,
+     -6.0,
+     {
+      "run": 2.2
+     }
+    ],
+    [
+     "emu",
+     "smug",
+     "hang",
+     "hang",
+     -1.8,
+     -7.6,
+     {
+      "run": 2.6
+     }
+    ],
+    [
+     "emu",
+     "smug",
+     "hang",
+     "hang",
+     2.6,
+     -8.4,
+     {
+      "run": 2.0
+     }
+    ]
+   ],
+   "a": 535,
+   "b": 707,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Hasta montaron una ametralladora en un cami\u00f3n, pero los p\u00e1jaros eran m\u00e1s r\u00e1pidos.",
+   "set": "O",
+   "cam": "prop",
+   "cast": [
+    [
+     "soldier",
+     "shock",
+     "point",
+     "hang",
+     5.2,
+     -7.4,
+     {}
+    ],
+    [
+     "emu",
+     "smug",
+     "hang",
+     "hang",
+     7.2,
+     -6.2,
+     {
+      "run": 2.0
+     }
+    ],
+    [
+     "emu",
+     "smug",
+     "hang",
+     "hang",
+     3.2,
+     -5.6,
+     {
+      "run": 2.4
+     }
+    ]
+   ],
+   "a": 708,
+   "b": 899,
+   "prop": [
+    6.4,
+    1.5,
+    -9
+   ],
+   "sfx": [
+    "thunk"
+   ]
+  },
+  {
+   "text": "A las pocas semanas el ej\u00e9rcito se retir\u00f3, y la prensa dijo que hab\u00edan ganado los em\u00fas.",
+   "set": "O",
+   "cam": "two",
+   "cast": [
+    [
+     "major",
+     "pained",
+     "hip",
+     "hip",
+     -0.8,
+     -3.6,
+     {}
+    ],
+    [
+     "emu",
+     "smug",
+     "hang",
+     "hang",
+     0.9,
+     -3.6,
+     {}
+    ]
+   ],
+   "a": 900,
+   "b": 1118,
+   "sfx": [
+    "ting"
+   ]
+  }
+ ]
+}

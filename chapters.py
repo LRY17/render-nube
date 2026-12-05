@@ -1,0 +1,65 @@
+# beat = (text, set, cam, cast, extra) ; cast item = [who, expr, L, R, x, z, opts]
+def P(who, expr, x, z, L='hang', R='hang', **o): return [who, expr, L, R, x, z, o]
+CH = {
+1: dict(title="The Cook Who Was Boiled", beats=[
+  ("In fifteen thirty, a cook named Richard Roose put poison in a pot of soup.", 'K', 'close', [P('cook','nervous',0,-2.4,R='belly')], {}),
+  ("Several people got sick, and two of them died. Henry the Eighth was furious.", 'B', 'two', [P('lord','pained',-0.8,-4.0), P('henry','stern',0.5,-5.4,'cross','cross')], {'sfx':['thunk']}),
+  ("So he passed a new law: poisoning was now treason.", 'B', 'close', [P('henry','stern',0,-5.4,'cross','point')], {'sfx':['thunk']}),
+  ("The punishment was brutal: boiling alive. Roose was the first.", 'K', 'two', [P('cook','shock',0,-2.8,'cheek','cheek')], {'sfx':['bell']}),
+  ("After that, every dish for the king was tasted first.", 'B', 'two', [P('henry','smile',0,-6.6,'hip'), P('lordB','nervous',1.2,-4.4)], {'banquet':True,'sfx':['ting']}),
+  ("Dinner at court was never relaxing.", 'B', 'wide', [P('henry','stern',0,-7.0,'cross','cross'), P('lord','nervous',-1.6,-3.5)], {'banquet':True}),
+]),
+2: dict(title="The Fool Who Could Say Anything", beats=[
+  ("Henry the Eighth could punish anyone. Except his jester.", 'B', 'two', [P('jester','grin',-0.7,-4.4,'wave','hang',wave=1), P('henry','stern',0.7,-5.2,'cross','cross')], {}),
+  ("Will Somers joined the court around fifteen twenty-five.", 'B', 'close', [P('jester','smile',0,-4.4,'hip')], {}),
+  ("He made jokes about the king that would cost anyone else their head.", 'B', 'two', [P('jester','laugh',-0.7,-4.4,'belly','belly'), P('lordB','shock',0.7,-4.6,'cheek','cheek')], {'sfx':['thunk']}),
+  ("When Henry's mood turned dark, Somers was said to calm him with a joke or a song.", 'C', 'two', [P('henry','pained',-0.7,-2.6), P('jester','smile',0.7,-2.5,'wave','hang',wave=1)], {}),
+  ("Everyone feared the king. Only the fool could tell him the truth.", 'B', 'two', [P('lord','nervous',-0.9,-4.2), P('jester','grin',0.4,-4.4,'point','hip'), P('henry','stern',1.6,-5.6,'cross','cross')], {'sfx':['ting']}),
+]),
+3: dict(title="Six Wives, One Rhyme", beats=[
+  ("Henry the Eighth had six wives. A rhyme helps you remember them.", 'B', 'two', [P('henry','smile',0,-5.4,'hip')], {}),
+  ("Divorced, beheaded, died. Divorced, beheaded, survived.", 'B', 'wide', [P('aragon','neutral',-2.5,-4.4),P('anne','shock',-1.5,-4.4),P('seymour','pained',-0.5,-4.4),P('cleves','neutral',0.5,-4.4),P('howard','shock',1.5,-4.4),P('parr','smile',2.5,-4.4)], {'sfx':['bell']}),
+  ("Catherine of Aragon was divorced. Anne Boleyn was beheaded. Jane Seymour died.", 'B', 'two', [P('aragon','stern',-1.1,-4.4),P('anne','shock',0,-4.4,'cheek','cheek'),P('seymour','pained',1.1,-4.4)], {}),
+  ("Anne of Cleves was divorced. Catherine Howard was beheaded.", 'B', 'two', [P('cleves','neutral',-0.7,-4.4,'hip'),P('howard','shock',0.7,-4.4,'cheek','cheek')], {}),
+  ("And Catherine Parr outlived him.", 'B', 'close', [P('parr','smile',0,-4.4,'hip')], {'sfx':['ting']}),
+  ("Six marriages. Only one wife got the last word.", 'B', 'two', [P('parr','grin',-0.7,-4.4,'hip'), P('henry','pained',0.8,-5.4)], {}),
+]),
+4: dict(title="Anne Boleyn and the Swordsman", beats=[
+  ("In fifteen thirty-six, Anne Boleyn was held in the Tower of London.", 'F', 'close', [P('anne','stern',0,-1.4,'cross','cross')], {}),
+  ("She was accused of treason, and found guilty.", 'F', 'two', [P('anne','shock',-0.6,-1.4,'cheek','cheek'), P('guard','stern',0.8,-1.4,'hang','spear')], {'sfx':['thunk']}),
+  ("Henry made one unusual choice: she would not die by the axe.", 'B', 'close', [P('henry','stern',0,-5.4,'cross','cross')], {}),
+  ("He brought in a swordsman from France, thought to be quicker and cleaner.", 'E', 'two', [P('headsman','neutral',1.5,-4.4,'cross','cross',y=1.4), P('anne','stern',-0.6,-3.8,'cross','cross',y=1.4)], {'axe':False}),
+  ("On May nineteenth, it was over in a single stroke.", 'E', 'wide', [P('headsman','neutral',1.5,-4.4,'cross','cross',y=1.4)], {'sfx':['thunk','bell']}),
+  ("Even then, the king paid for the best executioner.", 'B', 'close', [P('henry','neutral',0,-5.4,'cross','cross')], {}),
+]),
+5: dict(title="The Kitchens of Hampton Court", beats=[
+  ("At Hampton Court, the kitchens never slept.", 'K', 'wide', [P('cook','neutral',-2,-2.8,'hang','belly'), P('cook','nervous',2.2,-1.6,'point','hang',facing=-1)], {}),
+  ("Hundreds of people were fed there, twice a day.", 'K', 'two', [P('cook','grin',-0.8,-2.6,'wave','hip',wave=1), P('jester','smile',0.8,-2.5)], {}),
+  ("Roast beef, swans, peacocks, and sweet pies filled the tables.", 'B', 'wide', [P('lord','grin',-2.0,-3.5), P('lordB','smile',2.0,-3.0)], {'banquet':True,'sfx':['coins']}),
+  ("The king sat at the top, and the best dishes reached him first.", 'B', 'two', [P('henry','smile',0,-7.0,'hip','hang'), P('cook','nervous',1.2,-4.6,'belly')], {'banquet':True}),
+  ("A palace was not just a home. It was a machine for feeding power.", 'B', 'wide', [P('henry','stern',0,-7.0,'cross','cross')], {'banquet':True,'sfx':['bell']}),
+]),
+6: dict(title="Cardinal Wolsey", beats=[
+  ("Before Thomas Cromwell, Henry had another powerful man: Cardinal Wolsey.", 'B', 'two', [P('henry','neutral',-0.7,-5.0,'cross','cross'), P('wolsey','smile',0.7,-4.4,'hip')], {}),
+  ("He was a butcher's son, and he ran England for years.", 'B', 'close', [P('wolsey','grin',0,-4.4,'hip','hang')], {}),
+  ("Then Henry wanted to end his marriage, and the Pope said no.", 'B', 'two', [P('henry','stern',-0.7,-5.0,'cross','point'), P('wolsey','nervous',0.8,-4.4)], {'sfx':['thunk']}),
+  ("Wolsey could not get the annulment, and the king never forgave him.", 'B', 'close', [P('henry','stern',0,-5.4,'cross','cross')], {}),
+  ("He lost his power and his wealth, and he died in fifteen thirty, before his trial.", 'F', 'close', [P('wolsey','pained',0,-1.4,'cross','cross')], {'sfx':['bell']}),
+  ("In Henry's court, being useful was not enough. You had to succeed.", 'B', 'wide', [P('henry','stern',0,-6.0,'cross','cross'), P('lord','stern',-1.6,-4.0), P('lordB','nervous',1.6,-4.0)], {}),
+]),
+7: dict(title="Thomas Cromwell", beats=[
+  ("Thomas Cromwell was a blacksmith's son who became the king's right hand.", 'B', 'two', [P('henry','neutral',-0.7,-5.0,'cross','cross'), P('cromwell','smile',0.7,-4.4,'hip')], {}),
+  ("He closed the monasteries and made the king rich.", 'B', 'two', [P('cromwell','grin',-0.7,-4.4,'hip'), P('monk','pained',0.8,-4.4,'cheek','cheek')], {'sfx':['coins']}),
+  ("He also arranged Henry's marriage to Anne of Cleves.", 'B', 'two', [P('cleves','neutral',-0.7,-4.4,'hip'), P('cromwell','smile',0.8,-4.4,'point')], {}),
+  ("The king did not like her, and Cromwell took the blame.", 'B', 'two', [P('henry','stern',-0.7,-5.0,'cross','point'), P('cromwell','nervous',0.8,-4.4)], {'sfx':['thunk']}),
+  ("On July twenty-eighth, fifteen forty, he was executed. That same day, Henry married again.", 'E', 'wide', [P('cromwell','stern',-0.6,-3.8,'cross','cross',y=1.4), P('headsman','neutral',1.5,-4.4,'cross','cross',y=1.4)], {'sfx':['bell']}),
+  ("The most useful man in England became the most expendable.", 'B', 'close', [P('henry','neutral',0,-5.4,'cross','cross')], {}),
+]),
+8: dict(title="Catherine Parr", beats=[
+  ("Henry the Eighth's sixth wife did something no other wife did: she survived.", 'B', 'two', [P('parr','smile',-0.7,-4.4,'hip'), P('henry','neutral',0.8,-5.0,'cross','cross')], {}),
+  ("Catherine Parr was kind, clever, and a published writer.", 'C', 'close', [P('parr','smile',0,-2.5,'belly')], {}),
+  ("She brought the king's children back to court, and cared for him in his old age.", 'B', 'two', [P('parr','smile',-0.7,-4.4,'hip'), P('henry','pained',0.8,-5.0)], {}),
+  ("When Henry died in fifteen forty-seven, she was still his queen.", 'G', 'two', [P('henryBed','pained',0.5,-2.2,y=0.23), P('parr','pained',-0.5,-0.4)], {'sfx':['bell']}),
+  ("She had done what five others could not.", 'B', 'close', [P('parr','grin',0,-4.4,'hip')], {'sfx':['ting']}),
+]),
+}

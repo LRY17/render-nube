@@ -1,0 +1,156 @@
+{
+ "title": "El hombre que sobrevivi\u00f3 a dos bombas at\u00f3micas",
+ "total": 1102,
+ "beats": [
+  {
+   "text": "Tsutomu Yamaguchi fue o el hombre con menos suerte del mundo, o el que m\u00e1s.",
+   "set": "J",
+   "cam": "close",
+   "cast": [
+    [
+     "yama",
+     "nervous",
+     "hang",
+     "hang",
+     0,
+     -3.0,
+     {}
+    ]
+   ],
+   "a": 0,
+   "b": 154
+  },
+  {
+   "text": "En agosto de mil novecientos cuarenta y cinco, estaba en Hiroshima en un viaje de trabajo.",
+   "set": "J",
+   "cam": "two",
+   "cast": [
+    [
+     "yama",
+     "neutral",
+     "hip",
+     "hang",
+     -0.8,
+     -3.0,
+     {}
+    ],
+    [
+     "boss",
+     "stern",
+     "cross",
+     "cross",
+     0.9,
+     -3.2,
+     {}
+    ]
+   ],
+   "a": 155,
+   "b": 340
+  },
+  {
+   "text": "Sobrevivi\u00f3 a la primera bomba at\u00f3mica, herido,",
+   "set": "H",
+   "cam": "wide",
+   "cast": [
+    [
+     "yama",
+     "pained",
+     "cheek",
+     "hang",
+     0,
+     -3.5,
+     {}
+    ]
+   ],
+   "a": 341,
+   "b": 449,
+   "flash": 1,
+   "ruins": 1,
+   "light": "ash"
+  },
+  {
+   "text": "y tom\u00f3 un tren de vuelta a Nagasaki.",
+   "set": "R",
+   "cam": "two",
+   "cast": [
+    [
+     "yama",
+     "pained",
+     "hang",
+     "hang",
+     0,
+     -2.6,
+     {}
+    ]
+   ],
+   "a": 450,
+   "b": 548
+  },
+  {
+   "text": "El nueve de agosto ya estaba de nuevo en el trabajo, cont\u00e1ndole a su jefe lo que hab\u00eda visto.",
+   "set": "J",
+   "cam": "two",
+   "cast": [
+    [
+     "yama",
+     "pained",
+     "point",
+     "hang",
+     -0.8,
+     -3.0,
+     {}
+    ],
+    [
+     "boss",
+     "shock",
+     "cheek",
+     "cheek",
+     0.9,
+     -3.2,
+     {}
+    ]
+   ],
+   "a": 549,
+   "b": 719
+  },
+  {
+   "text": "Entonces cay\u00f3 la segunda bomba sobre Nagasaki. Y otra vez sobrevivi\u00f3.",
+   "set": "H",
+   "cam": "wide",
+   "cast": [
+    [
+     "yama",
+     "shock",
+     "hang",
+     "hang",
+     0,
+     -3.5,
+     {}
+    ]
+   ],
+   "a": 720,
+   "b": 897,
+   "flash": 1,
+   "ruins": 1,
+   "light": "ash"
+  },
+  {
+   "text": "Vivi\u00f3 hasta los noventa y tres a\u00f1os, y dedic\u00f3 sus \u00faltimos a\u00f1os a hablar a favor de la paz.",
+   "set": "H",
+   "cam": "two",
+   "cast": [
+    [
+     "yama",
+     "smile",
+     "hip",
+     "hang",
+     0,
+     -3.2,
+     {}
+    ]
+   ],
+   "a": 898,
+   "b": 1101
+  }
+ ]
+}

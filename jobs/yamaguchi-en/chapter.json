@@ -1,0 +1,156 @@
+{
+ "title": "The Man Who Survived Two Atomic Bombs",
+ "total": 960,
+ "beats": [
+  {
+   "text": "Tsutomu Yamaguchi was either the unluckiest man alive, or the luckiest.",
+   "set": "J",
+   "cam": "close",
+   "cast": [
+    [
+     "yama",
+     "nervous",
+     "hang",
+     "hang",
+     0,
+     -3.0,
+     {}
+    ]
+   ],
+   "a": 0,
+   "b": 154
+  },
+  {
+   "text": "In August nineteen forty-five, he was in Hiroshima on a business trip for his company.",
+   "set": "J",
+   "cam": "two",
+   "cast": [
+    [
+     "yama",
+     "neutral",
+     "hip",
+     "hang",
+     -0.8,
+     -3.0,
+     {}
+    ],
+    [
+     "boss",
+     "stern",
+     "cross",
+     "cross",
+     0.9,
+     -3.2,
+     {}
+    ]
+   ],
+   "a": 155,
+   "b": 322
+  },
+  {
+   "text": "He survived the first atomic bomb, injured,",
+   "set": "H",
+   "cam": "wide",
+   "cast": [
+    [
+     "yama",
+     "pained",
+     "cheek",
+     "hang",
+     0,
+     -3.5,
+     {}
+    ]
+   ],
+   "a": 323,
+   "b": 420,
+   "flash": 1,
+   "ruins": 1,
+   "light": "ash"
+  },
+  {
+   "text": "and took a train home to Nagasaki.",
+   "set": "R",
+   "cam": "two",
+   "cast": [
+    [
+     "yama",
+     "pained",
+     "hang",
+     "hang",
+     0,
+     -2.6,
+     {}
+    ]
+   ],
+   "a": 421,
+   "b": 501
+  },
+  {
+   "text": "On August ninth, he was back at work, telling his boss what he had seen.",
+   "set": "J",
+   "cam": "two",
+   "cast": [
+    [
+     "yama",
+     "pained",
+     "point",
+     "hang",
+     -0.8,
+     -3.0,
+     {}
+    ],
+    [
+     "boss",
+     "shock",
+     "cheek",
+     "cheek",
+     0.9,
+     -3.2,
+     {}
+    ]
+   ],
+   "a": 502,
+   "b": 643
+  },
+  {
+   "text": "Then the second bomb fell on Nagasaki. Again, he survived.",
+   "set": "H",
+   "cam": "wide",
+   "cast": [
+    [
+     "yama",
+     "shock",
+     "hang",
+     "hang",
+     0,
+     -3.5,
+     {}
+    ]
+   ],
+   "a": 644,
+   "b": 791,
+   "flash": 1,
+   "ruins": 1,
+   "light": "ash"
+  },
+  {
+   "text": "He lived to ninety-three, and spent his later years speaking for peace.",
+   "set": "H",
+   "cam": "two",
+   "cast": [
+    [
+     "yama",
+     "smile",
+     "hip",
+     "hang",
+     0,
+     -3.2,
+     {}
+    ]
+   ],
+   "a": 792,
+   "b": 959
+  }
+ ]
+}
