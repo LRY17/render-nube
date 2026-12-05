@@ -1,6 +1,6 @@
 {
  "title": "El hombre que vendi\u00f3 la Torre Eiffel",
- "total": 1173,
+ "total": 1093,
  "beats": [
   {
    "text": "En mil novecientos veinticinco, un estafador vendi\u00f3 la Torre Eiffel. O eso cuenta la historia.",
@@ -8,7 +8,7 @@
    "cam": "up",
    "cast": [],
    "a": 0,
-   "b": 221,
+   "b": 185,
    "ty": 13
   },
   {
@@ -26,8 +26,8 @@
      {}
     ]
    ],
-   "a": 222,
-   "b": 376
+   "a": 186,
+   "b": 340
   },
   {
    "text": "As\u00ed que se hizo pasar por funcionario del gobierno, e invit\u00f3 a chatarreros a un hotel de lujo.",
@@ -71,8 +71,8 @@
      {}
     ]
    ],
-   "a": 377,
-   "b": 554,
+   "a": 341,
+   "b": 515,
    "sfx": [
     "ting"
    ]
@@ -101,8 +101,8 @@
      {}
     ]
    ],
-   "a": 555,
-   "b": 714,
+   "a": 516,
+   "b": 675,
    "sfx": [
     "thunk"
    ]
@@ -122,8 +122,8 @@
      {}
     ]
    ],
-   "a": 715,
-   "b": 819,
+   "a": 676,
+   "b": 777,
    "sfx": [
     "coins"
    ]
@@ -145,8 +145,8 @@
      }
     ]
    ],
-   "a": 820,
-   "b": 959,
+   "a": 778,
+   "b": 914,
    "sfx": [
     "ting"
    ]
@@ -156,8 +156,8 @@
    "set": "N",
    "cam": "up",
    "cast": [],
-   "a": 960,
-   "b": 1172,
+   "a": 915,
+   "b": 1092,
    "ty": 13,
    "sfx": [
     "bell"

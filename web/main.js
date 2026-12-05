@@ -230,7 +230,7 @@ add(tbox(5, 0.05, 8, 1), M.carpet, 0, DECK + 0.03, -1.5, L, { cast: false });
 add(tbox(3.6, 0.14, 1.5, 1), M.wood, 0, DECK + 0.86, -4.2, L);
 for (const sx of [-1, 1]) for (const sz of [-1, 1]) add(tbox(0.14, 0.82, 0.14, 1), M.wood, sx * 1.65, DECK + 0.4, -4.2 + sz * 0.6, L);
 for (let i = 0; i < 4; i++) add(box(0.5, 0.03, 0.36), M.paper, -1.2 + i * 0.8, DECK + 0.95 + i * 0.01, -4.0 + (i % 2) * 0.3, L, { cast: false });
-add(box(2.4, 2.8, 0.1), GLOW, 0, DECK + 2.6, -5.9, L); for (const sx of [-1, 1]) add(box(0.7, 3.4, 0.22), M.velvet, sx * 1.75, DECK + 2.4, -5.75, L);
+add(box(2.4, 2.8, 0.1), GLOW, 0, DECK + 2.6, -5.72, L); for (const sx of [-1, 1]) add(box(0.7, 3.4, 0.22), M.velvet, sx * 1.75, DECK + 2.4, -5.62, L);
 add(new THREE.CylinderGeometry(0.5, 0.35, 0.25, 10), M.iron, 0, DECK + 4.1, -2, L);
 tapestry(L, -4.9, DECK + 2.4, -2, 1.8, 2.4, M.green, Math.PI / 2); tapestry(L, 4.9, DECK + 2.4, -2, 1.8, 2.4, M.blue, -Math.PI / 2);
 for (const sx of [-1, 1]) { add(tbox(0.7, 0.5, 0.7, 1), M.velvet, sx * 2.6, DECK + 0.25, -1.0, L); add(tbox(0.7, 0.9, 0.12, 1), M.velvet, sx * 2.6, DECK + 0.75, -1.35, L); }
@@ -241,8 +241,8 @@ const N = mkSet(900);
 add(box(160, 0.3, 160), M.hill, 0, DECK - 0.15, -10, N, { cast: false });
 add(tbox(16, 0.04, 70, 3), M.stone, 0, DECK + 0.02, -10, N, { cast: false });
 for (const sx of [-1, 1]) for (const sz of [-1, 1]) { const leg = add(box(0.7, 11, 0.7), M.towerM, sx * 2.8, DECK + 5.0, -24 + sz * 2.8, N); leg.rotation.z = sx * 0.2; leg.rotation.x = -sz * 0.2; }
-add(box(6.2, 0.5, 6.2), M.towerM, 0, DECK + 10.2, -24, N); add(box(3.6, 5.2, 0.2), M.black, 0, DECK + 2.6, -21.1, N); add(box(3.6, 5.2, 0.2), M.black, 0, DECK + 2.6, -26.9, N);
-for (let k = 0; k < 4; k++) add(box(5.2 - k * 0.2, 0.18, 0.18), M.towerM, 0, DECK + 2.0 + k * 2.0, -24 + 2.2 - k * 0.5, N);
+add(box(6.2, 0.5, 6.2), M.towerM, 0, DECK + 10.2, -24, N);
+for (let k = 0; k < 5; k++) for (const sz of [-1, 1]) add(box(5.0 - k * 0.5, 0.22, 0.22), M.towerM, 0, DECK + 1.6 + k * 1.9, -24 + sz * (2.45 - k * 0.2), N);
 add(new THREE.CylinderGeometry(0.7, 2.3, 9, 4), M.towerM, 0, DECK + 15, -24, N).rotation.y = Math.PI / 4;
 add(box(3.0, 0.4, 3.0), M.towerM, 0, DECK + 19.6, -24, N);
 add(new THREE.CylinderGeometry(0.06, 0.55, 7, 4), M.towerM, 0, DECK + 23.3, -24, N).rotation.y = Math.PI / 4;
@@ -251,10 +251,10 @@ for (let i = 0; i < 12; i++) { const x = (i % 2 ? 1 : -1) * 7, z = 4 - i * 4.5; 
 
 // J) engineering office (Japan, 1945)
 const J = mkSet(1000);
-room(J, 8, 8, 3.6, M.plaster, M.plank, 0, false);
+room(J, 8, 8, 3.6, M.cream, M.plank, 0, false);
 for (const [x, z, ry] of [[-2, -3, 0], [2, -3, 0], [0, -0.5, 0]]) { add(tbox(2.0, 0.1, 1.0, 1), M.wood, x, DECK + 0.85, z, J); for (const a of [-0.85, 0.85]) add(tbox(0.1, 0.8, 0.8, 1), M.wood, x + a, DECK + 0.4, z, J); add(box(0.7, 0.02, 0.5), M.paper, x - 0.3, DECK + 0.92, z, J, { cast: false }); }
-add(box(2.0, 1.5, 0.1), GLOW, -2.5, DECK + 2.2, -3.9, J); add(box(2.0, 1.5, 0.1), GLOW, 2.5, DECK + 2.2, -3.9, J);
-tapestry(J, 0, DECK + 2.1, -3.9, 2.2, 1.4, M.blue); add(tbox(1.6, 2.4, 0.5, 1), M.wood, 3.6, DECK + 1.2, -2.0, J);
+add(box(2.0, 1.5, 0.1), GLOW, -2.5, DECK + 2.2, -3.72, J); add(box(2.0, 1.5, 0.1), GLOW, 2.5, DECK + 2.2, -3.72, J); for (const sx of [-2.5, 2.5]) add(box(0.06, 1.5, 0.14), M.wood, sx, DECK + 2.2, -3.7, J);
+add(new THREE.CylinderGeometry(0.32, 0.32, 0.06, 20), M.cream, 0, DECK + 2.9, -3.74, J).rotation.x = Math.PI / 2; add(tbox(1.6, 2.4, 0.5, 1), M.wood, 3.6, DECK + 1.2, -2.0, J);
 add(new THREE.CylinderGeometry(0.3, 0.3, 0.06, 12), M.cream, 0, DECK + 3.3, -1, J); add(new THREE.CylinderGeometry(0.02, 0.02, 0.5, 4), M.black, 0, DECK + 3.55, -1, J);
 
 // R) train carriage
@@ -275,17 +275,18 @@ for (let i = 0; i < 6; i++) { const sx = i % 2 ? 1 : -1; add(box(0.5, 4 + rngN()
 
 // O) outback wheat field
 const O = mkSet(1300);
-add(box(220, 0.3, 220), M.sand, 0, DECK - 0.15, -20, O, { cast: false });
+add(box(104, 0.3, 104), M.sand, 0, DECK - 0.15, -20, O, { cast: false });
 add(tbox(9, 0.04, 90, 3), M.dirt, 0, DECK + 0.02, -20, O, { cast: false });
-for (let i = 0; i < 520; i++) { const x = (rngN() - 0.5) * 70, z = 10 - rngN() * 70; if (Math.abs(x) < 4.6 && z > -16) continue; const h = 0.55 + rngN() * 0.7; add(box(0.1, h, 0.1), i % 3 ? M.wheat : M.wheatD, x, DECK + h / 2, z, O, { cast: false }); }
+for (let i = 0; i < 700; i++) { const x = (rngN() - 0.5) * 60, z = 12 - rngN() * 34; if (Math.abs(x) < 4.6 && z > -16) continue; const h = 0.5 + rngN() * 0.8; add(new THREE.ConeGeometry(0.28 + rngN() * 0.12, h, 5), i % 3 ? M.wheat : M.wheatD, x, DECK + h / 2, z, O, { cast: false }); }
 for (let i = 0; i < 9; i++) for (const sx of [-1, 1]) { add(box(0.12, 1.1, 0.12), M.wood, sx * 5.2, DECK + 0.55, 4 - i * 5, O); if (i) add(box(0.05, 0.06, 5), M.wood, sx * 5.2, DECK + 0.9, 4 - i * 5 + 2.5, O); }
 for (let i = 0; i < 6; i++) { const sx = i % 2 ? 1 : -1, x = sx * (30 + i * 9), z = -28 - i * 7; add(new THREE.SphereGeometry(10 + i, 12, 8), i % 2 ? M.hill : M.hillFar, x, DECK - 2, z, O).scale.y = 0.45; }
 add(tbox(5, 3.2, 4, 2), M.barn, -9, DECK + 1.6, -16, O); add(new THREE.ConeGeometry(3.9, 1.8, 4), M.roofB, -9, DECK + 4.1, -16, O).rotation.y = Math.PI / 4;
 for (const x of [-12, 11, 17]) { add(new THREE.CylinderGeometry(0.2, 0.28, 2.2, 6), M.trunk, x, DECK + 1.1, -12, O); add(new THREE.SphereGeometry(1.7, 10, 8), M.dgreen, x, DECK + 3, -12, O).scale.y = 0.8; }
-const truckG = new THREE.Group(); truckG.position.set(1300 + 6.4, DECK, -9); truckG.rotation.y = -0.5; world.add(truckG);
+{ const hz = add(new THREE.CylinderGeometry(47, 47, 7, 40, 1, true), new THREE.MeshBasicMaterial({ color: '#d8b878', side: THREE.BackSide, fog: false }), 0, DECK + 3, -20, O, { cast: false }); hz.userData.ndSkip = true; }
+const truckG = new THREE.Group(); truckG.position.set(1300 + 4.2, DECK, -8.6); truckG.rotation.y = -0.35; world.add(truckG);
 add(tbox(1.9, 0.9, 4.2, 1), M.dgreen, 0, 0.9, 0, truckG); add(tbox(1.9, 1.2, 1.5, 1), M.dgreen, 0, 1.6, 1.3, truckG); add(box(1.7, 0.6, 0.06), GLOW, 0, 1.8, 2.06, truckG);
 for (const sx of [-1, 1]) for (const sz of [-1.3, 1.3]) { const w = add(new THREE.CylinderGeometry(0.45, 0.45, 0.3, 12), M.tyre, sx * 1.0, 0.45, sz, truckG); w.rotation.z = Math.PI / 2; }
-const mgG = new THREE.Group(); mgG.position.set(1300 + 0.0, DECK, -9.5); mgG.rotation.y = -0.5; world.add(mgG);
+const mgG = new THREE.Group(); mgG.position.set(1300 + 4.2, DECK + 1.9, -8.2); mgG.rotation.y = -0.35; world.add(mgG);
 add(box(0.1, 0.1, 1.6), M.iron, 0, 1.0, 0.6, mgG); add(box(0.5, 0.25, 0.5), M.iron, 0, 1.0, -0.2, mgG); for (const sx of [-1, 0, 1]) add(box(0.05, 0.9, 0.05), M.iron, sx * 0.35, 0.5, 0.0 + (sx ? 0 : 0.35), mgG).rotation.z = sx * 0.3;
 
 // rain (camera-space streaks)

@@ -1,6 +1,6 @@
 {
  "title": "El hombre que sobrevivi\u00f3 a dos bombas at\u00f3micas",
- "total": 1102,
+ "total": 1015,
  "beats": [
   {
    "text": "Tsutomu Yamaguchi fue o el hombre con menos suerte del mundo, o el que m\u00e1s.",
@@ -18,7 +18,7 @@
     ]
    ],
    "a": 0,
-   "b": 154
+   "b": 151
   },
   {
    "text": "En agosto de mil novecientos cuarenta y cinco, estaba en Hiroshima en un viaje de trabajo.",
@@ -44,8 +44,8 @@
      {}
     ]
    ],
-   "a": 155,
-   "b": 340
+   "a": 152,
+   "b": 319
   },
   {
    "text": "Sobrevivi\u00f3 a la primera bomba at\u00f3mica, herido,",
@@ -62,8 +62,8 @@
      {}
     ]
    ],
-   "a": 341,
-   "b": 449,
+   "a": 320,
+   "b": 414,
    "flash": 1,
    "ruins": 1,
    "light": "ash"
@@ -83,8 +83,8 @@
      {}
     ]
    ],
-   "a": 450,
-   "b": 548
+   "a": 415,
+   "b": 498
   },
   {
    "text": "El nueve de agosto ya estaba de nuevo en el trabajo, cont\u00e1ndole a su jefe lo que hab\u00eda visto.",
@@ -110,8 +110,8 @@
      {}
     ]
    ],
-   "a": 549,
-   "b": 719
+   "a": 499,
+   "b": 668
   },
   {
    "text": "Entonces cay\u00f3 la segunda bomba sobre Nagasaki. Y otra vez sobrevivi\u00f3.",
@@ -128,8 +128,8 @@
      {}
     ]
    ],
-   "a": 720,
-   "b": 897,
+   "a": 669,
+   "b": 811,
    "flash": 1,
    "ruins": 1,
    "light": "ash"
@@ -149,8 +149,8 @@
      {}
     ]
    ],
-   "a": 898,
-   "b": 1101
+   "a": 812,
+   "b": 1014
   }
  ]
 }

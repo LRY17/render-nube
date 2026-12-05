@@ -1,6 +1,6 @@
 {
  "title": "La guerra de los em\u00fas",
- "total": 1119,
+ "total": 1001,
  "beats": [
   {
    "text": "En mil novecientos treinta y dos, el ej\u00e9rcito australiano fue a la guerra contra unos p\u00e1jaros.",
@@ -27,7 +27,7 @@
     ]
    ],
    "a": 0,
-   "b": 194
+   "b": 184
   },
   {
    "text": "Miles de em\u00fas destrozaban los cultivos de trigo del oeste de Australia, y los granjeros pidieron ayuda.",
@@ -80,8 +80,8 @@
      {}
     ]
    ],
-   "a": 195,
-   "b": 399
+   "a": 185,
+   "b": 369
   },
   {
    "text": "Llegaron soldados con dos ametralladoras y diez mil balas.",
@@ -116,8 +116,8 @@
      {}
     ]
    ],
-   "a": 400,
-   "b": 534,
+   "a": 370,
+   "b": 489,
    "sfx": [
     "thunk"
    ]
@@ -179,8 +179,8 @@
      }
     ]
    ],
-   "a": 535,
-   "b": 707,
+   "a": 490,
+   "b": 652,
    "sfx": [
     "whoosh"
    ]
@@ -188,15 +188,15 @@
   {
    "text": "Hasta montaron una ametralladora en un cami\u00f3n, pero los p\u00e1jaros eran m\u00e1s r\u00e1pidos.",
    "set": "O",
-   "cam": "prop",
+   "cam": "wide",
    "cast": [
     [
      "soldier",
      "shock",
      "point",
      "hang",
-     5.2,
-     -7.4,
+     2.2,
+     -6.2,
      {}
     ],
     [
@@ -204,8 +204,8 @@
      "smug",
      "hang",
      "hang",
-     7.2,
-     -6.2,
+     -0.6,
+     -5.6,
      {
       "run": 2.0
      }
@@ -215,20 +215,26 @@
      "smug",
      "hang",
      "hang",
-     3.2,
-     -5.6,
+     -2.4,
+     -7.2,
      {
       "run": 2.4
      }
+    ],
+    [
+     "emu",
+     "smug",
+     "hang",
+     "hang",
+     0.8,
+     -8.4,
+     {
+      "run": 1.8
+     }
     ]
    ],
-   "a": 708,
-   "b": 899,
-   "prop": [
-    6.4,
-    1.5,
-    -9
-   ],
+   "a": 653,
+   "b": 803,
    "sfx": [
     "thunk"
    ]
@@ -257,8 +263,8 @@
      {}
     ]
    ],
-   "a": 900,
-   "b": 1118,
+   "a": 804,
+   "b": 1000,
    "sfx": [
     "ting"
    ]
