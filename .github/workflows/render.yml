@@ -63,6 +63,8 @@ jobs:
           pattern: frames-*
           merge-multiple: true
           path: frames
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Encode
         run: |
           ffmpeg -v error -y -i jobs/${{ inputs.job }}/mix_raw.wav -af "loudnorm=I=-14:TP=-1.5:LRA=7" -ar 48000 -ac 2 mix.wav
